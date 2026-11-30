@@ -1,61 +1,17 @@
 {
- "updated": "2026-11-29T18:36+00:00",
- "count": 44,
+ "updated": "2026-11-30T23:14+00:00",
+ "count": 35,
  "jobs": [
   {
-   "title": "Meteorologist",
-   "employer": "StormGeo",
-   "location": "Houston, TX",
+   "title": "Trading Meteorologist in United States Of America, Oregon, Portland",
+   "employer": "Iberdrola Renewables",
+   "location": "Portland, OR",
    "salary": null,
    "date_posted": "2026-11-29",
    "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/543649824",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/549885415",
    "sector": "private",
-   "state": "TX"
-  },
-  {
-   "title": "Computational Atmospheric Scientist",
-   "employer": "Aligned Labs Inc",
-   "location": "New York, NY",
-   "salary": null,
-   "date_posted": "2026-11-29",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/538925245",
-   "sector": "private",
-   "state": "NY"
-  },
-  {
-   "title": "Climate Analyst",
-   "employer": "Ocean Conservancy",
-   "location": "Washington, DC",
-   "salary": null,
-   "date_posted": "2026-11-29",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/537345094",
-   "sector": "private",
-   "state": "DC"
-  },
-  {
-   "title": "Meteorologist Developer",
-   "employer": "Lynker",
-   "location": "College Park, MD",
-   "salary": null,
-   "date_posted": "2026-11-29",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/532817889",
-   "sector": "private",
-   "state": "MD"
-  },
-  {
-   "title": "Meteorologist",
-   "employer": "Hearst Television, Inc.",
-   "location": "Dallas, TX",
-   "salary": null,
-   "date_posted": "2026-11-29",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/528371528",
-   "sector": "TV",
-   "state": "TX"
+   "state": "OR"
   },
   {
    "title": "Meteorologist",
@@ -100,17 +56,6 @@
    "url": "https://www.ihirebroadcasting.com/jobs/view/549381353",
    "sector": "federal",
    "state": "DC"
-  },
-  {
-   "title": "Trading Meteorologist",
-   "employer": "Iberdrola Group",
-   "location": "Portland, OR",
-   "salary": null,
-   "date_posted": "2026-11-25",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/549338797",
-   "sector": "private",
-   "state": "OR"
   },
   {
    "title": "Meteorologist - Wlbt",
@@ -190,17 +135,6 @@
    "state": "VA"
   },
   {
-   "title": "Meteorologist (Part-time/Temporary)",
-   "employer": "Nexstar",
-   "location": "Wichita, KS",
-   "salary": null,
-   "date_posted": "2026-11-21",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/548823123",
-   "sector": "TV",
-   "state": "KS"
-  },
-  {
    "title": "Lead Meteorologist",
    "employer": "National Oceanic and Atmospheric Administration",
    "location": "Ruskin, Florida + 10 location(s)",
@@ -243,17 +177,6 @@
    "url": "https://www.usajobs.gov/job/892947000",
    "sector": "military",
    "state": "NY"
-  },
-  {
-   "title": "Air Quality Meteorologist / Forecaster (EHM II)",
-   "employer": "State of South Carolina",
-   "location": "Richland, SC",
-   "salary": null,
-   "date_posted": "2026-11-13",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/547515437",
-   "sector": "private",
-   "state": "SC"
   },
   {
    "title": "Weather Graphics Production Artist",
@@ -388,17 +311,6 @@
    "state": "AL"
   },
   {
-   "title": "Senior Manager, Meteorological Technologies",
-   "employer": "The Weather Company",
-   "location": "Andover, MA",
-   "salary": null,
-   "date_posted": "2026-09-22",
-   "source": "Greenhouse (employer careers page)",
-   "url": "https://job-boards.greenhouse.io/theweathercompany/jobs/5175205007",
-   "sector": "private",
-   "state": "MA"
-  },
-  {
    "title": "Weather Science Intern",
    "employer": "The Weather Company",
    "location": "Atlanta, GA",
@@ -474,17 +386,6 @@
    "url": "https://www.usajobs.gov/job/851076600",
    "sector": "military",
    "state": "GA"
-  },
-  {
-   "title": "Meteorologist - Spectrum News 1",
-   "employer": "Spectrum News (Charter)",
-   "location": "Austin, TX",
-   "salary": null,
-   "date_posted": null,
-   "source": "Employer careers page",
-   "url": "https://jobs.spectrum.com/job/austin/meteorologist-spectrum-news-1/4673/98755779088",
-   "sector": "TV",
-   "state": "TX"
   }
  ]
 }
