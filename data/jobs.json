@@ -1,38 +1,93 @@
 {
- "updated": "2026-12-02T07:45+00:00",
- "count": 40,
+ "updated": "2026-12-03T12:25+00:00",
+ "count": 42,
  "jobs": [
   {
-   "title": "Part-Time Weather Forecaster II",
-   "employer": "RedTown Technical Services, LLC",
+   "title": "Meteorologist",
+   "employer": "WJXT",
    "location": "Jacksonville, FL",
    "salary": null,
-   "date_posted": "2026-12-02",
+   "date_posted": "2026-12-03",
    "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/550093709",
-   "sector": "private",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/530543337",
+   "sector": "TV",
    "state": "FL"
   },
   {
-   "title": "Weather Forecaster/Observer-Guantanamo Bay, Cuba",
-   "employer": "RedTown Technical Services, LLC",
-   "location": "Norman, OK",
+   "title": "Meteorologist",
+   "employer": "WDIV",
+   "location": "Detroit, MI",
    "salary": null,
-   "date_posted": "2026-12-02",
+   "date_posted": "2026-12-03",
    "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/550093667",
-   "sector": "private",
-   "state": "OK"
+   "url": "https://www.ihirebroadcasting.com/jobs/view/532962391",
+   "sector": "TV",
+   "state": "MI"
   },
   {
-   "title": "Weather Forecaster/Observer-Corpus Christi, TX",
-   "employer": "RedTown Technical Services, LLC",
-   "location": "Corpus Christi, TX",
+   "title": "Meteorologist (Instruction)",
+   "employer": "Air Education and Training Command",
+   "location": "Keesler AFB, MS",
    "salary": null,
-   "date_posted": "2026-12-02",
+   "date_posted": "2026-12-03",
    "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/550093580",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/550566334",
    "sector": "private",
+   "state": "MS"
+  },
+  {
+   "title": "Meteorologist",
+   "employer": "StormGeo",
+   "location": "Houston, TX",
+   "salary": null,
+   "date_posted": "2026-12-03",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/543649824",
+   "sector": "private",
+   "state": "TX"
+  },
+  {
+   "title": "Computational Atmospheric Scientist",
+   "employer": "Aligned Labs Inc",
+   "location": "New York, NY",
+   "salary": null,
+   "date_posted": "2026-12-03",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/538925245",
+   "sector": "private",
+   "state": "NY"
+  },
+  {
+   "title": "Climate Analyst",
+   "employer": "Ocean Conservancy",
+   "location": "Washington, DC",
+   "salary": null,
+   "date_posted": "2026-12-03",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/537345094",
+   "sector": "private",
+   "state": "DC"
+  },
+  {
+   "title": "Meteorologist Developer",
+   "employer": "Lynker",
+   "location": "College Park, MD",
+   "salary": null,
+   "date_posted": "2026-12-03",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/532817889",
+   "sector": "private",
+   "state": "MD"
+  },
+  {
+   "title": "Meteorologist",
+   "employer": "Hearst Television, Inc.",
+   "location": "Dallas, TX",
+   "salary": null,
+   "date_posted": "2026-12-03",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/528371528",
+   "sector": "TV",
    "state": "TX"
   },
   {
@@ -58,70 +113,48 @@
    "state": "FL"
   },
   {
+   "title": "Part-Time Weather Forecaster II",
+   "employer": "RedTown Technical Services, LLC",
+   "location": "Jacksonville, FL",
+   "salary": null,
+   "date_posted": "2026-12-01",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/550093709",
+   "sector": "private",
+   "state": "FL"
+  },
+  {
+   "title": "Weather Forecaster/Observer-Guantanamo Bay, Cuba",
+   "employer": "RedTown Technical Services, LLC",
+   "location": "Norman, OK",
+   "salary": null,
+   "date_posted": "2026-12-01",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/550093667",
+   "sector": "private",
+   "state": "OK"
+  },
+  {
+   "title": "Weather Forecaster/Observer-Corpus Christi, TX",
+   "employer": "RedTown Technical Services, LLC",
+   "location": "Corpus Christi, TX",
+   "salary": null,
+   "date_posted": "2026-12-01",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/550093580",
+   "sector": "private",
+   "state": "TX"
+  },
+  {
    "title": "Wildfire Meteorologist - Oahu",
    "employer": "Hawaiian Electric",
    "location": "Honolulu, HI",
    "salary": null,
-   "date_posted": "2026-12-02",
+   "date_posted": "2026-12-01",
    "source": "iHireBroadcasting",
    "url": "https://www.ihirebroadcasting.com/jobs/view/550038914",
    "sector": "private",
    "state": "HI"
-  },
-  {
-   "title": "Meteorologist",
-   "employer": "StormGeo",
-   "location": "Houston, TX",
-   "salary": null,
-   "date_posted": "2026-12-02",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/543649824",
-   "sector": "private",
-   "state": "TX"
-  },
-  {
-   "title": "Computational Atmospheric Scientist",
-   "employer": "Aligned Labs Inc",
-   "location": "New York, NY",
-   "salary": null,
-   "date_posted": "2026-12-02",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/538925245",
-   "sector": "private",
-   "state": "NY"
-  },
-  {
-   "title": "Climate Analyst",
-   "employer": "Ocean Conservancy",
-   "location": "Washington, DC",
-   "salary": null,
-   "date_posted": "2026-12-02",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/537345094",
-   "sector": "private",
-   "state": "DC"
-  },
-  {
-   "title": "Meteorologist Developer",
-   "employer": "Lynker",
-   "location": "College Park, MD",
-   "salary": null,
-   "date_posted": "2026-12-02",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/532817889",
-   "sector": "private",
-   "state": "MD"
-  },
-  {
-   "title": "Meteorologist",
-   "employer": "Hearst Television, Inc.",
-   "location": "Dallas, TX",
-   "salary": null,
-   "date_posted": "2026-12-02",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/528371528",
-   "sector": "TV",
-   "state": "TX"
   },
   {
    "title": "Trading Meteorologist in United States Of America, Oregon, Portland",
@@ -212,28 +245,6 @@
    "state": "FL"
   },
   {
-   "title": "Meteorologist",
-   "employer": "WJXT",
-   "location": "Jacksonville, FL",
-   "salary": null,
-   "date_posted": "2026-11-18",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/530543337",
-   "sector": "TV",
-   "state": "FL"
-  },
-  {
-   "title": "Meteorologist",
-   "employer": "WDIV",
-   "location": "Detroit, MI",
-   "salary": null,
-   "date_posted": "2026-11-18",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/532962391",
-   "sector": "TV",
-   "state": "MI"
-  },
-  {
    "title": "METEOROLOGICAL TECHNICIAN",
    "employer": "Air National Guard Units",
    "location": "Niagara Falls, New York",
@@ -320,6 +331,17 @@
    "url": "https://job-boards.greenhouse.io/theweathercompany/jobs/5270411007",
    "sector": "private",
    "state": "Remote"
+  },
+  {
+   "title": "Meteorologist, KGTV",
+   "employer": "Scripps (KGTV ABC 10)",
+   "location": "San Diego, CA",
+   "salary": "$120,000 - $130,000 per year",
+   "date_posted": "2026-10-19",
+   "source": "Employer careers page",
+   "url": "https://scripps.wd115.myworkdayjobs.com/en-US/Scripps_Careers/job/Meteorologist--KGTV_JR036902-1",
+   "sector": "TV",
+   "state": "CA"
   },
   {
    "title": "Expert Meteorologist",
