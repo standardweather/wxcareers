@@ -1,7 +1,84 @@
 {
- "updated": "2026-12-03T12:25+00:00",
- "count": 42,
+ "updated": "2026-12-04T18:52+00:00",
+ "count": 41,
  "jobs": [
+  {
+   "title": "Meteorologist",
+   "employer": "United States Fleet Forces Command",
+   "location": "Monterey, CA",
+   "salary": null,
+   "date_posted": "2026-12-04",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/550814977",
+   "sector": "private",
+   "state": "CA"
+  },
+  {
+   "title": "Meteorologist (W/End) - Witn",
+   "employer": "Gray Television",
+   "location": "Greenville, NC",
+   "salary": null,
+   "date_posted": "2026-12-04",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/550800513",
+   "sector": "TV",
+   "state": "NC"
+  },
+  {
+   "title": "Meteorologist",
+   "employer": "StormGeo",
+   "location": "Houston, TX",
+   "salary": null,
+   "date_posted": "2026-12-04",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/543649824",
+   "sector": "private",
+   "state": "TX"
+  },
+  {
+   "title": "Computational Atmospheric Scientist",
+   "employer": "Aligned Labs Inc",
+   "location": "New York, NY",
+   "salary": null,
+   "date_posted": "2026-12-04",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/538925245",
+   "sector": "private",
+   "state": "NY"
+  },
+  {
+   "title": "Meteorologist Developer",
+   "employer": "Lynker",
+   "location": "College Park, MD",
+   "salary": null,
+   "date_posted": "2026-12-04",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/532817889",
+   "sector": "private",
+   "state": "MD"
+  },
+  {
+   "title": "Meteorologist",
+   "employer": "Hearst Television, Inc.",
+   "location": "Dallas, TX",
+   "salary": null,
+   "date_posted": "2026-12-04",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/528371528",
+   "sector": "TV",
+   "state": "TX"
+  },
+  {
+   "title": "Digital Content & Engagement Intern \u2013 Forecasting and Communications",
+   "employer": "AccuWeather",
+   "location": "State College, PA",
+   "salary": null,
+   "date_posted": "2026-12-04",
+   "source": "Greenhouse (employer careers page)",
+   "url": "https://job-boards.greenhouse.io/accuweather/jobs/8189209",
+   "sector": "private",
+   "state": "PA"
+  },
   {
    "title": "Meteorologist",
    "employer": "WJXT",
@@ -14,17 +91,6 @@
    "state": "FL"
   },
   {
-   "title": "Meteorologist",
-   "employer": "WDIV",
-   "location": "Detroit, MI",
-   "salary": null,
-   "date_posted": "2026-12-03",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/532962391",
-   "sector": "TV",
-   "state": "MI"
-  },
-  {
    "title": "Meteorologist (Instruction)",
    "employer": "Air Education and Training Command",
    "location": "Keesler AFB, MS",
@@ -34,61 +100,6 @@
    "url": "https://www.ihirebroadcasting.com/jobs/view/550566334",
    "sector": "private",
    "state": "MS"
-  },
-  {
-   "title": "Meteorologist",
-   "employer": "StormGeo",
-   "location": "Houston, TX",
-   "salary": null,
-   "date_posted": "2026-12-03",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/543649824",
-   "sector": "private",
-   "state": "TX"
-  },
-  {
-   "title": "Computational Atmospheric Scientist",
-   "employer": "Aligned Labs Inc",
-   "location": "New York, NY",
-   "salary": null,
-   "date_posted": "2026-12-03",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/538925245",
-   "sector": "private",
-   "state": "NY"
-  },
-  {
-   "title": "Climate Analyst",
-   "employer": "Ocean Conservancy",
-   "location": "Washington, DC",
-   "salary": null,
-   "date_posted": "2026-12-03",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/537345094",
-   "sector": "private",
-   "state": "DC"
-  },
-  {
-   "title": "Meteorologist Developer",
-   "employer": "Lynker",
-   "location": "College Park, MD",
-   "salary": null,
-   "date_posted": "2026-12-03",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/532817889",
-   "sector": "private",
-   "state": "MD"
-  },
-  {
-   "title": "Meteorologist",
-   "employer": "Hearst Television, Inc.",
-   "location": "Dallas, TX",
-   "salary": null,
-   "date_posted": "2026-12-03",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/528371528",
-   "sector": "TV",
-   "state": "TX"
   },
   {
    "title": "Meteorologist - Wdam",
@@ -172,7 +183,7 @@
    "employer": "WXXV-TV",
    "location": "Gulfport, MS",
    "salary": null,
-   "date_posted": "2026-11-28",
+   "date_posted": "2026-11-27",
    "source": "iHireBroadcasting",
    "url": "https://www.ihirebroadcasting.com/jobs/view/549703501",
    "sector": "TV",
@@ -183,7 +194,7 @@
    "employer": "Accuweather Inc",
    "location": "Wichita, KS",
    "salary": null,
-   "date_posted": "2026-11-27",
+   "date_posted": "2026-11-26",
    "source": "iHireBroadcasting",
    "url": "https://www.ihirebroadcasting.com/jobs/view/549529043",
    "sector": "private",
@@ -194,22 +205,11 @@
    "employer": "University of California",
    "location": "San Diego, CA",
    "salary": null,
-   "date_posted": "2026-11-27",
+   "date_posted": "2026-11-26",
    "source": "iHireBroadcasting",
    "url": "https://www.ihirebroadcasting.com/jobs/view/549524464",
    "sector": "academic",
    "state": "CA"
-  },
-  {
-   "title": "Meteorologist",
-   "employer": "U.S. Department of Agriculture",
-   "location": "Washington, DC",
-   "salary": null,
-   "date_posted": "2026-11-26",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/549381353",
-   "sector": "federal",
-   "state": "DC"
   },
   {
    "title": "Meteorologist/Hydrologist/Physical Scientist",
@@ -223,6 +223,17 @@
    "state": "AK"
   },
   {
+   "title": "Meteorologist",
+   "employer": "Office of the Chief Economist",
+   "location": "Washington, District of Columbia",
+   "salary": "Starting at $121,785 Per year (GS 13)",
+   "date_posted": "2026-11-23",
+   "source": "USAJOBS",
+   "url": "https://www.usajobs.gov/job/893941500",
+   "sector": "private",
+   "state": "DC"
+  },
+  {
    "title": "Weekend Meteorologist",
    "employer": "WSLS",
    "location": "Roanoke, VA",
@@ -232,17 +243,6 @@
    "url": "https://www.ihirebroadcasting.com/jobs/view/541315013",
    "sector": "TV",
    "state": "VA"
-  },
-  {
-   "title": "Lead Meteorologist",
-   "employer": "National Oceanic and Atmospheric Administration",
-   "location": "Ruskin, Florida + 10 location(s)",
-   "salary": "Starting at $106,437 Per year (GS 13)",
-   "date_posted": "2026-11-20",
-   "source": "USAJOBS",
-   "url": "https://www.usajobs.gov/job/893599200",
-   "sector": "federal",
-   "state": "FL"
   },
   {
    "title": "METEOROLOGICAL TECHNICIAN",
@@ -287,17 +287,6 @@
    "url": "https://spire.com/careers/job-openings/job/?gh_jid=7898534&gh_jid=7898534",
    "sector": "private",
    "state": "CO"
-  },
-  {
-   "title": "Digital Content & Engagement Intern \u2013 Forecasting and Communications",
-   "employer": "AccuWeather",
-   "location": "State College, PA",
-   "salary": null,
-   "date_posted": "2026-11-06",
-   "source": "Greenhouse (employer careers page)",
-   "url": "https://job-boards.greenhouse.io/accuweather/jobs/8189209",
-   "sector": "private",
-   "state": "PA"
   },
   {
    "title": "Senior Lightning Scientist",
