@@ -1,7 +1,40 @@
 {
- "updated": "2026-12-04T18:52+00:00",
- "count": 41,
+ "updated": "2026-12-05T18:42+00:00",
+ "count": 36,
  "jobs": [
+  {
+   "title": "Meteorologist, WXYZ",
+   "employer": "The E. W. Scripps Co",
+   "location": "Detroit, MI",
+   "salary": null,
+   "date_posted": "2026-12-05",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/551037293",
+   "sector": "TV",
+   "state": "MI"
+  },
+  {
+   "title": "Meteorologist (per diem)",
+   "employer": "Viacom CBS",
+   "location": "Southfield, MI",
+   "salary": null,
+   "date_posted": "2026-12-05",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/550993113",
+   "sector": "TV",
+   "state": "MI"
+  },
+  {
+   "title": "Meteorologist",
+   "employer": "Sinclair Broadcast Group, Inc.",
+   "location": "Asheville, NC",
+   "salary": null,
+   "date_posted": "2026-12-05",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/550969796",
+   "sector": "TV",
+   "state": "NC"
+  },
   {
    "title": "Meteorologist",
    "employer": "United States Fleet Forces Command",
@@ -23,50 +56,6 @@
    "url": "https://www.ihirebroadcasting.com/jobs/view/550800513",
    "sector": "TV",
    "state": "NC"
-  },
-  {
-   "title": "Meteorologist",
-   "employer": "StormGeo",
-   "location": "Houston, TX",
-   "salary": null,
-   "date_posted": "2026-12-04",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/543649824",
-   "sector": "private",
-   "state": "TX"
-  },
-  {
-   "title": "Computational Atmospheric Scientist",
-   "employer": "Aligned Labs Inc",
-   "location": "New York, NY",
-   "salary": null,
-   "date_posted": "2026-12-04",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/538925245",
-   "sector": "private",
-   "state": "NY"
-  },
-  {
-   "title": "Meteorologist Developer",
-   "employer": "Lynker",
-   "location": "College Park, MD",
-   "salary": null,
-   "date_posted": "2026-12-04",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/532817889",
-   "sector": "private",
-   "state": "MD"
-  },
-  {
-   "title": "Meteorologist",
-   "employer": "Hearst Television, Inc.",
-   "location": "Dallas, TX",
-   "salary": null,
-   "date_posted": "2026-12-04",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/528371528",
-   "sector": "TV",
-   "state": "TX"
   },
   {
    "title": "Digital Content & Engagement Intern \u2013 Forecasting and Communications",
@@ -179,37 +168,15 @@
    "state": "OR"
   },
   {
-   "title": "Meteorologist",
-   "employer": "WXXV-TV",
-   "location": "Gulfport, MS",
-   "salary": null,
-   "date_posted": "2026-11-27",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/549703501",
-   "sector": "TV",
-   "state": "MS"
-  },
-  {
    "title": "Storm Warning Meteorologist",
-   "employer": "Accuweather Inc",
+   "employer": "AccuWeather",
    "location": "Wichita, KS",
    "salary": null,
-   "date_posted": "2026-11-26",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/549529043",
+   "date_posted": "2026-11-25",
+   "source": "Greenhouse (employer careers page)",
+   "url": "https://job-boards.greenhouse.io/accuweather/jobs/8406616",
    "sector": "private",
    "state": "KS"
-  },
-  {
-   "title": "Research & Operations Meteorologist",
-   "employer": "University of California",
-   "location": "San Diego, CA",
-   "salary": null,
-   "date_posted": "2026-11-26",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/549524464",
-   "sector": "academic",
-   "state": "CA"
   },
   {
    "title": "Meteorologist/Hydrologist/Physical Scientist",
@@ -322,17 +289,6 @@
    "state": "Remote"
   },
   {
-   "title": "Meteorologist, KGTV",
-   "employer": "Scripps (KGTV ABC 10)",
-   "location": "San Diego, CA",
-   "salary": "$120,000 - $130,000 per year",
-   "date_posted": "2026-10-19",
-   "source": "Employer careers page",
-   "url": "https://scripps.wd115.myworkdayjobs.com/en-US/Scripps_Careers/job/Meteorologist--KGTV_JR036902-1",
-   "sector": "TV",
-   "state": "CA"
-  },
-  {
    "title": "Expert Meteorologist",
    "employer": "Tomorrow.io",
    "location": "Remote US",
@@ -342,17 +298,6 @@
    "url": "https://boards.greenhouse.io/tomorrow/jobs/8038098003?gh_jid=8038098003",
    "sector": "private",
    "state": "Remote"
-  },
-  {
-   "title": "METEOROLOGIST",
-   "employer": "Air Force Civilian Career Training",
-   "location": "Asheville, North Carolina + 1 location(s)",
-   "salary": "Starting at $50,460 Per year (GS 7-9)",
-   "date_posted": "2026-10-13",
-   "source": "USAJOBS",
-   "url": "https://www.usajobs.gov/job/888500300",
-   "sector": "military",
-   "state": "NC"
   },
   {
    "title": "Meteorologist",
