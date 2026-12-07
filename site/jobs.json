@@ -1,7 +1,40 @@
 {
- "updated": "2026-12-06T18:37+00:00",
- "count": 38,
+ "updated": "2026-12-07T23:41+00:00",
+ "count": 40,
  "jobs": [
+  {
+   "title": "Meteorologist",
+   "employer": "National Oceanic and Atmospheric Administration",
+   "location": "Las Vegas, NV",
+   "salary": null,
+   "date_posted": "2026-12-07",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/551225400",
+   "sector": "federal",
+   "state": "NV"
+  },
+  {
+   "title": "Meteorologist (Wildland Fire)",
+   "employer": "Office of the Secretary of the Interior",
+   "location": "Billings, Montana",
+   "salary": "Starting at $89,508 Per year (GS 12-13)",
+   "date_posted": "2026-12-07",
+   "source": "USAJOBS",
+   "url": "https://www.usajobs.gov/job/895623500",
+   "sector": "private",
+   "state": "MT"
+  },
+  {
+   "title": "Forecasting Intern",
+   "employer": "AccuWeather",
+   "location": "State College, PA",
+   "salary": null,
+   "date_posted": "2026-12-07",
+   "source": "Greenhouse (employer careers page)",
+   "url": "https://job-boards.greenhouse.io/accuweather/jobs/8456894",
+   "sector": "private",
+   "state": "PA"
+  },
   {
    "title": "Weekend Meteorologist",
    "employer": "WSLS",
@@ -113,28 +146,6 @@
    "state": "MS"
   },
   {
-   "title": "Bilingual Meteorologist",
-   "employer": "Fort Myers Broadcasting Co",
-   "location": "Fort Myers, FL",
-   "salary": null,
-   "date_posted": "2026-12-02",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/550309773",
-   "sector": "TV",
-   "state": "FL"
-  },
-  {
-   "title": "Part-Time Weather Forecaster II",
-   "employer": "RedTown Technical Services, LLC",
-   "location": "Jacksonville, FL",
-   "salary": null,
-   "date_posted": "2026-12-01",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/550093709",
-   "sector": "private",
-   "state": "FL"
-  },
-  {
    "title": "Weather Forecaster/Observer-Guantanamo Bay, Cuba",
    "employer": "RedTown Technical Services, LLC",
    "location": "Norman, OK",
@@ -146,15 +157,15 @@
    "state": "OK"
   },
   {
-   "title": "Weather Forecaster/Observer-Corpus Christi, TX",
-   "employer": "RedTown Technical Services, LLC",
-   "location": "Corpus Christi, TX",
+   "title": "Bilingual Meteorologist",
+   "employer": "Fort Myers Broadcasting Co",
+   "location": "Fort Myers, FL",
    "salary": null,
    "date_posted": "2026-12-01",
    "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/550093580",
-   "sector": "private",
-   "state": "TX"
+   "url": "https://www.ihirebroadcasting.com/jobs/view/550309773",
+   "sector": "TV",
+   "state": "FL"
   },
   {
    "title": "Wildfire Meteorologist - Oahu",
@@ -172,11 +183,22 @@
    "employer": "Iberdrola Renewables",
    "location": "Portland, OR",
    "salary": null,
-   "date_posted": "2026-11-30",
+   "date_posted": "2026-11-29",
    "source": "iHireBroadcasting",
    "url": "https://www.ihirebroadcasting.com/jobs/view/549885415",
    "sector": "private",
    "state": "OR"
+  },
+  {
+   "title": "Meteorologist",
+   "employer": "WXXV-TV",
+   "location": "Gulfport, MS",
+   "salary": null,
+   "date_posted": "2026-11-27",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/549703501",
+   "sector": "TV",
+   "state": "MS"
   },
   {
    "title": "Storm Warning Meteorologist",
