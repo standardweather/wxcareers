@@ -1,7 +1,51 @@
 {
- "updated": "2026-12-07T23:41+00:00",
- "count": 40,
+ "updated": "2026-12-08T21:50+00:00",
+ "count": 38,
  "jobs": [
+  {
+   "title": "Chief Meteorologist - Wndu",
+   "employer": "Gray Television",
+   "location": "South Bend, IN",
+   "salary": null,
+   "date_posted": "2026-12-08",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/551496065",
+   "sector": "TV",
+   "state": "IN"
+  },
+  {
+   "title": "Meteorologist (P/T) - Kfvs",
+   "employer": "Gray Television",
+   "location": "Cape Girardeau, MO",
+   "salary": null,
+   "date_posted": "2026-12-08",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/551495959",
+   "sector": "TV",
+   "state": "MO"
+  },
+  {
+   "title": "Meteorologist - Kait",
+   "employer": "Gray Television",
+   "location": "Jonesboro, AR",
+   "salary": null,
+   "date_posted": "2026-12-08",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/551494285",
+   "sector": "TV",
+   "state": "AR"
+  },
+  {
+   "title": "Meteorologist (Wildland Fire)",
+   "employer": "Office of the Secretary of the Interior",
+   "location": "Billings, MT",
+   "salary": null,
+   "date_posted": "2026-12-08",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/551457056",
+   "sector": "private",
+   "state": "MT"
+  },
   {
    "title": "Meteorologist",
    "employer": "National Oceanic and Atmospheric Administration",
@@ -12,17 +56,6 @@
    "url": "https://www.ihirebroadcasting.com/jobs/view/551225400",
    "sector": "federal",
    "state": "NV"
-  },
-  {
-   "title": "Meteorologist (Wildland Fire)",
-   "employer": "Office of the Secretary of the Interior",
-   "location": "Billings, Montana",
-   "salary": "Starting at $89,508 Per year (GS 12-13)",
-   "date_posted": "2026-12-07",
-   "source": "USAJOBS",
-   "url": "https://www.usajobs.gov/job/895623500",
-   "sector": "private",
-   "state": "MT"
   },
   {
    "title": "Forecasting Intern",
@@ -157,50 +190,6 @@
    "state": "OK"
   },
   {
-   "title": "Bilingual Meteorologist",
-   "employer": "Fort Myers Broadcasting Co",
-   "location": "Fort Myers, FL",
-   "salary": null,
-   "date_posted": "2026-12-01",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/550309773",
-   "sector": "TV",
-   "state": "FL"
-  },
-  {
-   "title": "Wildfire Meteorologist - Oahu",
-   "employer": "Hawaiian Electric",
-   "location": "Honolulu, HI",
-   "salary": null,
-   "date_posted": "2026-12-01",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/550038914",
-   "sector": "private",
-   "state": "HI"
-  },
-  {
-   "title": "Trading Meteorologist in United States Of America, Oregon, Portland",
-   "employer": "Iberdrola Renewables",
-   "location": "Portland, OR",
-   "salary": null,
-   "date_posted": "2026-11-29",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/549885415",
-   "sector": "private",
-   "state": "OR"
-  },
-  {
-   "title": "Meteorologist",
-   "employer": "WXXV-TV",
-   "location": "Gulfport, MS",
-   "salary": null,
-   "date_posted": "2026-11-27",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/549703501",
-   "sector": "TV",
-   "state": "MS"
-  },
-  {
    "title": "Storm Warning Meteorologist",
    "employer": "AccuWeather",
    "location": "Wichita, KS",
@@ -210,17 +199,6 @@
    "url": "https://job-boards.greenhouse.io/accuweather/jobs/8406616",
    "sector": "private",
    "state": "KS"
-  },
-  {
-   "title": "Meteorologist/Hydrologist/Physical Scientist",
-   "employer": "National Oceanic and Atmospheric Administration",
-   "location": "Anchorage, Alaska + 10 location(s)",
-   "salary": "Starting at $106,437 Per year (GS 13)",
-   "date_posted": "2026-11-23",
-   "source": "USAJOBS",
-   "url": "https://www.usajobs.gov/job/893709100",
-   "sector": "federal",
-   "state": "AK"
   },
   {
    "title": "Meteorologist",
