@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-10T00:42+00:00",
- "count": 39,
+ "updated": "2026-12-11T03:08+00:00",
+ "count": 38,
  "jobs": [
+  {
+   "title": "Weekend Meteorologist",
+   "employer": "TEGNA Inc.",
+   "location": "Little Rock, AR",
+   "salary": null,
+   "date_posted": "2026-12-11",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/552022158",
+   "sector": "TV",
+   "state": "AR"
+  },
+  {
+   "title": "WLS PER DIEM NEWSPERSON - METEOROLOGIST (As-Needed)",
+   "employer": "The Walt Disney Co",
+   "location": "Chicago, IL",
+   "salary": null,
+   "date_posted": "2026-12-11",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/551959784",
+   "sector": "TV",
+   "state": "IL"
+  },
   {
    "title": "Chief Meteorologist",
    "employer": "TEGNA Inc.",
@@ -12,6 +34,17 @@
    "url": "https://www.ihirebroadcasting.com/jobs/view/551803075",
    "sector": "TV",
    "state": "ID"
+  },
+  {
+   "title": "Aviation Meteorologist",
+   "employer": "Tomorrow.io",
+   "location": "New York, New York, United States",
+   "salary": null,
+   "date_posted": "2026-12-10",
+   "source": "Greenhouse (employer careers page)",
+   "url": "https://boards.greenhouse.io/tomorrow/jobs/7930860003?gh_jid=7930860003",
+   "sector": "aviation",
+   "state": "NY"
   },
   {
    "title": "Meteorologist - Kfvs",
@@ -25,11 +58,22 @@
    "state": "MO"
   },
   {
+   "title": "Launch Weather Officer, SLD 30 OSS",
+   "employer": "Space Systems Command",
+   "location": "Vandenberg AFB, California",
+   "salary": "Starting at $104,349 Per year (NH 3)",
+   "date_posted": "2026-12-09",
+   "source": "USAJOBS",
+   "url": "https://www.usajobs.gov/job/896041400",
+   "sector": "private",
+   "state": "CA"
+  },
+  {
    "title": "Chief Meteorologist - Wndu",
    "employer": "Gray Television",
    "location": "South Bend, IN",
    "salary": null,
-   "date_posted": "2026-12-09",
+   "date_posted": "2026-12-08",
    "source": "iHireBroadcasting",
    "url": "https://www.ihirebroadcasting.com/jobs/view/551496065",
    "sector": "TV",
@@ -40,7 +84,7 @@
    "employer": "Gray Television",
    "location": "Cape Girardeau, MO",
    "salary": null,
-   "date_posted": "2026-12-09",
+   "date_posted": "2026-12-08",
    "source": "iHireBroadcasting",
    "url": "https://www.ihirebroadcasting.com/jobs/view/551495959",
    "sector": "TV",
@@ -51,7 +95,7 @@
    "employer": "Gray Television",
    "location": "Jonesboro, AR",
    "salary": null,
-   "date_posted": "2026-12-09",
+   "date_posted": "2026-12-08",
    "source": "iHireBroadcasting",
    "url": "https://www.ihirebroadcasting.com/jobs/view/551494285",
    "sector": "TV",
@@ -62,7 +106,7 @@
    "employer": "Office of the Secretary of the Interior",
    "location": "Billings, MT",
    "salary": null,
-   "date_posted": "2026-12-09",
+   "date_posted": "2026-12-08",
    "source": "iHireBroadcasting",
    "url": "https://www.ihirebroadcasting.com/jobs/view/551457056",
    "sector": "private",
@@ -102,17 +146,6 @@
    "state": "PA"
   },
   {
-   "title": "Forecasting Intern",
-   "employer": "AccuWeather",
-   "location": "State College, PA",
-   "salary": null,
-   "date_posted": "2026-12-07",
-   "source": "Greenhouse (employer careers page)",
-   "url": "https://job-boards.greenhouse.io/accuweather/jobs/8456894",
-   "sector": "private",
-   "state": "PA"
-  },
-  {
    "title": "Meteorologist, WXYZ",
    "employer": "The E. W. Scripps Co",
    "location": "Detroit, MI",
@@ -133,17 +166,6 @@
    "url": "https://www.ihirebroadcasting.com/jobs/view/550993113",
    "sector": "TV",
    "state": "MI"
-  },
-  {
-   "title": "Meteorologist",
-   "employer": "United States Fleet Forces Command",
-   "location": "Monterey, CA",
-   "salary": null,
-   "date_posted": "2026-12-05",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/550814977",
-   "sector": "private",
-   "state": "CA"
   },
   {
    "title": "Meteorologist",
@@ -168,15 +190,15 @@
    "state": "MI"
   },
   {
-   "title": "Meteorologist (W/End) - Witn",
-   "employer": "Gray Television",
-   "location": "Greenville, NC",
-   "salary": null,
+   "title": "METEOROLOGIST",
+   "employer": "United States Fleet Forces Command",
+   "location": "Monterey, California",
+   "salary": "Starting at $77,161 Per year (GS 9-11)",
    "date_posted": "2026-12-04",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/550800513",
-   "sector": "TV",
-   "state": "NC"
+   "source": "USAJOBS",
+   "url": "https://www.usajobs.gov/job/895182800",
+   "sector": "private",
+   "state": "CA"
   },
   {
    "title": "Digital Content & Engagement Intern \u2013 Forecasting and Communications",
@@ -188,17 +210,6 @@
    "url": "https://job-boards.greenhouse.io/accuweather/jobs/8189209",
    "sector": "private",
    "state": "PA"
-  },
-  {
-   "title": "METEOROLOGIST (INSTRUCTION)",
-   "employer": "Air Education and Training Command",
-   "location": "Keesler AFB, Mississippi",
-   "salary": "Starting at $74,678 Per year (GS 11)",
-   "date_posted": "2026-12-03",
-   "source": "USAJOBS",
-   "url": "https://www.usajobs.gov/job/894983200",
-   "sector": "private",
-   "state": "MS"
   },
   {
    "title": "Storm Warning Meteorologist",
@@ -353,28 +364,6 @@
    "url": "https://www.usajobs.gov/job/887393400",
    "sector": "federal",
    "state": "AL"
-  },
-  {
-   "title": "Weather Science Intern",
-   "employer": "The Weather Company",
-   "location": "Atlanta, GA",
-   "salary": null,
-   "date_posted": "2026-09-22",
-   "source": "Greenhouse (employer careers page)",
-   "url": "https://job-boards.greenhouse.io/theweathercompany/jobs/5209679007",
-   "sector": "private",
-   "state": "GA"
-  },
-  {
-   "title": "Aviation Meteorologist (Future Talent Pipeline)",
-   "employer": "Tomorrow.io",
-   "location": "Remote US",
-   "salary": null,
-   "date_posted": "2026-08-21",
-   "source": "Greenhouse (employer careers page)",
-   "url": "https://boards.greenhouse.io/tomorrow/jobs/7930860003?gh_jid=7930860003",
-   "sector": "aviation",
-   "state": "Remote"
   },
   {
    "title": "Chief Meteorologist",
