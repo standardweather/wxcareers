@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-11T03:08+00:00",
+ "updated": "2026-12-12T03:07+00:00",
  "count": 38,
  "jobs": [
+  {
+   "title": "Meteorologist",
+   "employer": "9&10 News",
+   "location": "Traverse City, MI",
+   "salary": null,
+   "date_posted": "2026-12-12",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/552164401",
+   "sector": "TV",
+   "state": "MI"
+  },
+  {
+   "title": "Meteorologist",
+   "employer": "Sinclair Broadcast Group, Inc.",
+   "location": "Bristol, VA",
+   "salary": null,
+   "date_posted": "2026-12-12",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/552126852",
+   "sector": "TV",
+   "state": "VA"
+  },
   {
    "title": "Weekend Meteorologist",
    "employer": "TEGNA Inc.",
@@ -135,17 +157,6 @@
    "state": "VA"
   },
   {
-   "title": "Meteorologist",
-   "employer": "Sinclair Broadcast Group",
-   "location": "Johnstown, PA",
-   "salary": null,
-   "date_posted": "2026-12-07",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/551163395",
-   "sector": "TV",
-   "state": "PA"
-  },
-  {
    "title": "Meteorologist, WXYZ",
    "employer": "The E. W. Scripps Co",
    "location": "Detroit, MI",
@@ -153,17 +164,6 @@
    "date_posted": "2026-12-06",
    "source": "iHireBroadcasting",
    "url": "https://www.ihirebroadcasting.com/jobs/view/551037293",
-   "sector": "TV",
-   "state": "MI"
-  },
-  {
-   "title": "Meteorologist (per diem)",
-   "employer": "Viacom CBS",
-   "location": "Southfield, MI",
-   "salary": null,
-   "date_posted": "2026-12-06",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/550993113",
    "sector": "TV",
    "state": "MI"
   },
@@ -399,17 +399,6 @@
    "state": "Other"
   },
   {
-   "title": "METEOROLOGICAL TECHNICIAN - TITLE 32",
-   "employer": "Air National Guard Units",
-   "location": "Robins AFB, Georgia",
-   "salary": "Starting at $61,111 Per year (GS 9)",
-   "date_posted": "2026-01-02",
-   "source": "USAJOBS",
-   "url": "https://www.usajobs.gov/job/851247100",
-   "sector": "military",
-   "state": "GA"
-  },
-  {
    "title": "SUPERVISORY METEOROLOGICAL TECHNICIAN - TITLE 32",
    "employer": "Air National Guard Units",
    "location": "Robins AFB, Georgia",
@@ -417,6 +406,17 @@
    "date_posted": "2026-01-02",
    "source": "USAJOBS",
    "url": "https://www.usajobs.gov/job/851076600",
+   "sector": "military",
+   "state": "GA"
+  },
+  {
+   "title": "METEOROLOGICAL TECHNICIAN - TITLE 32",
+   "employer": "Air National Guard Units",
+   "location": "Robins AFB, Georgia",
+   "salary": "Starting at $61,111 Per year (GS 9)",
+   "date_posted": "2026-01-02",
+   "source": "USAJOBS",
+   "url": "https://www.usajobs.gov/job/851247100",
    "sector": "military",
    "state": "GA"
   }
