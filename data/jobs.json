@@ -1,7 +1,84 @@
 {
- "updated": "2026-12-14T01:39+00:00",
+ "updated": "2026-12-15T07:28+00:00",
  "count": 36,
  "jobs": [
+  {
+   "title": "Weekend Meteorologist",
+   "employer": "Nexstar",
+   "location": "Rock Island, IL",
+   "salary": null,
+   "date_posted": "2026-12-15",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/552685285",
+   "sector": "TV",
+   "state": "IL"
+  },
+  {
+   "title": "Aviation Meteorologist",
+   "employer": "The Tomorrow Companies Inc.",
+   "location": "Boston, MA",
+   "salary": null,
+   "date_posted": "2026-12-15",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/552665468",
+   "sector": "aviation",
+   "state": "MA"
+  },
+  {
+   "title": "Weekend Meteorologist",
+   "employer": "Allen Media Broadcasting",
+   "location": "Eugene, OR",
+   "salary": null,
+   "date_posted": "2026-12-15",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/552572325",
+   "sector": "TV",
+   "state": "OR"
+  },
+  {
+   "title": "Broadcast Meteorologist (Weekend)",
+   "employer": "Allen Media Broadcasting",
+   "location": "Waterloo, IA",
+   "salary": null,
+   "date_posted": "2026-12-15",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/552570255",
+   "sector": "TV",
+   "state": "IA"
+  },
+  {
+   "title": "Meteorologist",
+   "employer": "WCYB/WEMT/CW4",
+   "location": "Boise, ID",
+   "salary": null,
+   "date_posted": "2026-12-15",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/552568741",
+   "sector": "TV",
+   "state": "ID"
+  },
+  {
+   "title": "Chief Meteorologist",
+   "employer": "Allen Media Broadcasting",
+   "location": "Eugene, OR",
+   "salary": null,
+   "date_posted": "2026-12-15",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/552566279",
+   "sector": "TV",
+   "state": "OR"
+  },
+  {
+   "title": "Lead Meteorologist",
+   "employer": "National Oceanic and Atmospheric Administration",
+   "location": "Eureka, CA",
+   "salary": null,
+   "date_posted": "2026-12-15",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/552537897",
+   "sector": "federal",
+   "state": "CA"
+  },
   {
    "title": "Meteorologist",
    "employer": "9&10 News",
@@ -69,17 +146,6 @@
    "state": "NY"
   },
   {
-   "title": "Meteorologist - Kfvs",
-   "employer": "Gray Television",
-   "location": "Cape Girardeau, MO",
-   "salary": null,
-   "date_posted": "2026-12-09",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/551666088",
-   "sector": "TV",
-   "state": "MO"
-  },
-  {
    "title": "Launch Weather Officer, SLD 30 OSS",
    "employer": "Space Systems Command",
    "location": "Vandenberg AFB, California",
@@ -91,103 +157,26 @@
    "state": "CA"
   },
   {
-   "title": "Chief Meteorologist - Wndu",
-   "employer": "Gray Television",
-   "location": "South Bend, IN",
-   "salary": null,
-   "date_posted": "2026-12-08",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/551496065",
-   "sector": "TV",
-   "state": "IN"
-  },
-  {
-   "title": "Meteorologist - Kait",
-   "employer": "Gray Television",
-   "location": "Jonesboro, AR",
-   "salary": null,
-   "date_posted": "2026-12-08",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/551494285",
-   "sector": "TV",
-   "state": "AR"
-  },
-  {
    "title": "Meteorologist (Wildland Fire)",
    "employer": "Office of the Secretary of the Interior",
-   "location": "Billings, MT",
-   "salary": null,
-   "date_posted": "2026-12-08",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/551457056",
+   "location": "Billings, Montana",
+   "salary": "Starting at $89,508 Per year (GS 12-13)",
+   "date_posted": "2026-12-07",
+   "source": "USAJOBS",
+   "url": "https://www.usajobs.gov/job/895623500",
    "sector": "private",
    "state": "MT"
-  },
-  {
-   "title": "Meteorologist",
-   "employer": "National Oceanic and Atmospheric Administration",
-   "location": "Las Vegas, NV",
-   "salary": null,
-   "date_posted": "2026-12-08",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/551225400",
-   "sector": "federal",
-   "state": "NV"
   },
   {
    "title": "Weekend Meteorologist",
    "employer": "WSLS",
    "location": "Roanoke, VA",
    "salary": null,
-   "date_posted": "2026-12-07",
+   "date_posted": "2026-12-06",
    "source": "iHireBroadcasting",
    "url": "https://www.ihirebroadcasting.com/jobs/view/541315013",
    "sector": "TV",
    "state": "VA"
-  },
-  {
-   "title": "Meteorologist (per diem)",
-   "employer": "Viacom CBS",
-   "location": "Southfield, MI",
-   "salary": null,
-   "date_posted": "2026-12-06",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/550993113",
-   "sector": "TV",
-   "state": "MI"
-  },
-  {
-   "title": "Meteorologist",
-   "employer": "United States Fleet Forces Command",
-   "location": "Monterey, CA",
-   "salary": null,
-   "date_posted": "2026-12-05",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/550814977",
-   "sector": "private",
-   "state": "CA"
-  },
-  {
-   "title": "Meteorologist",
-   "employer": "WJXT",
-   "location": "Jacksonville, FL",
-   "salary": null,
-   "date_posted": "2026-12-04",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/530543337",
-   "sector": "TV",
-   "state": "FL"
-  },
-  {
-   "title": "Meteorologist",
-   "employer": "WDIV",
-   "location": "Detroit, MI",
-   "salary": null,
-   "date_posted": "2026-12-04",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/532962391",
-   "sector": "TV",
-   "state": "MI"
   },
   {
    "title": "Digital Content & Engagement Intern \u2013 Forecasting and Communications",
@@ -199,6 +188,28 @@
    "url": "https://job-boards.greenhouse.io/accuweather/jobs/8189209",
    "sector": "private",
    "state": "PA"
+  },
+  {
+   "title": "Meteorologist",
+   "employer": "WJXT",
+   "location": "Jacksonville, FL",
+   "salary": null,
+   "date_posted": "2026-12-03",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/530543337",
+   "sector": "TV",
+   "state": "FL"
+  },
+  {
+   "title": "Meteorologist",
+   "employer": "WDIV",
+   "location": "Detroit, MI",
+   "salary": null,
+   "date_posted": "2026-12-03",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/532962391",
+   "sector": "TV",
+   "state": "MI"
   },
   {
    "title": "Storm Warning Meteorologist",
@@ -287,17 +298,6 @@
    "url": "https://job-boards.greenhouse.io/theweathercompany/jobs/5270411007",
    "sector": "private",
    "state": "Remote"
-  },
-  {
-   "title": "Meteorologist, KGTV",
-   "employer": "Scripps (KGTV ABC 10)",
-   "location": "San Diego, CA",
-   "salary": "$120,000 - $130,000 per year",
-   "date_posted": "2026-10-19",
-   "source": "Employer careers page",
-   "url": "https://scripps.wd115.myworkdayjobs.com/en-US/Scripps_Careers/job/Meteorologist--KGTV_JR036902-1",
-   "sector": "TV",
-   "state": "CA"
   },
   {
    "title": "Expert Meteorologist",
