@@ -1,7 +1,73 @@
 {
- "updated": "2026-12-15T07:28+00:00",
- "count": 36,
+ "updated": "2026-12-16T04:41+00:00",
+ "count": 41,
  "jobs": [
+  {
+   "title": "Meteorologist",
+   "employer": "StormGeo",
+   "location": "Houston, TX",
+   "salary": null,
+   "date_posted": "2026-12-16",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/543649824",
+   "sector": "private",
+   "state": "TX"
+  },
+  {
+   "title": "Computational Atmospheric Scientist",
+   "employer": "Aligned Labs Inc",
+   "location": "New York, NY",
+   "salary": null,
+   "date_posted": "2026-12-16",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/538925245",
+   "sector": "private",
+   "state": "NY"
+  },
+  {
+   "title": "Climate Analyst",
+   "employer": "Ocean Conservancy",
+   "location": "Washington, DC",
+   "salary": null,
+   "date_posted": "2026-12-16",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/537345094",
+   "sector": "private",
+   "state": "DC"
+  },
+  {
+   "title": "Meteorologist Developer",
+   "employer": "Lynker",
+   "location": "College Park, MD",
+   "salary": null,
+   "date_posted": "2026-12-16",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/532817889",
+   "sector": "private",
+   "state": "MD"
+  },
+  {
+   "title": "Meteorologist",
+   "employer": "Hearst Television, Inc.",
+   "location": "Dallas, TX",
+   "salary": null,
+   "date_posted": "2026-12-16",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/528371528",
+   "sector": "TV",
+   "state": "TX"
+  },
+  {
+   "title": "Meteorologist III, Chief",
+   "employer": "Nexstar",
+   "location": "Sioux City, IA",
+   "salary": null,
+   "date_posted": "2026-12-16",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/552865305",
+   "sector": "TV",
+   "state": "IA"
+  },
   {
    "title": "Weekend Meteorologist",
    "employer": "Nexstar",
@@ -124,17 +190,6 @@
    "state": "IL"
   },
   {
-   "title": "Chief Meteorologist",
-   "employer": "TEGNA Inc.",
-   "location": "Boise, ID",
-   "salary": null,
-   "date_posted": "2026-12-10",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/551803075",
-   "sector": "TV",
-   "state": "ID"
-  },
-  {
    "title": "Aviation Meteorologist",
    "employer": "Tomorrow.io",
    "location": "New York, New York, United States",
@@ -179,22 +234,11 @@
    "state": "VA"
   },
   {
-   "title": "Digital Content & Engagement Intern \u2013 Forecasting and Communications",
-   "employer": "AccuWeather",
-   "location": "State College, PA",
-   "salary": null,
-   "date_posted": "2026-12-04",
-   "source": "Greenhouse (employer careers page)",
-   "url": "https://job-boards.greenhouse.io/accuweather/jobs/8189209",
-   "sector": "private",
-   "state": "PA"
-  },
-  {
    "title": "Meteorologist",
    "employer": "WJXT",
    "location": "Jacksonville, FL",
    "salary": null,
-   "date_posted": "2026-12-03",
+   "date_posted": "2026-12-04",
    "source": "iHireBroadcasting",
    "url": "https://www.ihirebroadcasting.com/jobs/view/530543337",
    "sector": "TV",
@@ -205,11 +249,22 @@
    "employer": "WDIV",
    "location": "Detroit, MI",
    "salary": null,
-   "date_posted": "2026-12-03",
+   "date_posted": "2026-12-04",
    "source": "iHireBroadcasting",
    "url": "https://www.ihirebroadcasting.com/jobs/view/532962391",
    "sector": "TV",
    "state": "MI"
+  },
+  {
+   "title": "Digital Content & Engagement Intern \u2013 Forecasting and Communications",
+   "employer": "AccuWeather",
+   "location": "State College, PA",
+   "salary": null,
+   "date_posted": "2026-12-04",
+   "source": "Greenhouse (employer careers page)",
+   "url": "https://job-boards.greenhouse.io/accuweather/jobs/8189209",
+   "sector": "private",
+   "state": "PA"
   },
   {
    "title": "Storm Warning Meteorologist",
@@ -300,15 +355,15 @@
    "state": "Remote"
   },
   {
-   "title": "Expert Meteorologist",
-   "employer": "Tomorrow.io",
-   "location": "Remote US",
-   "salary": null,
+   "title": "Meteorologist, KGTV",
+   "employer": "Scripps (KGTV ABC 10)",
+   "location": "San Diego, CA",
+   "salary": "$120,000 - $130,000 per year",
    "date_posted": "2026-10-19",
-   "source": "Greenhouse (employer careers page)",
-   "url": "https://boards.greenhouse.io/tomorrow/jobs/8038098003?gh_jid=8038098003",
-   "sector": "private",
-   "state": "Remote"
+   "source": "Employer careers page",
+   "url": "https://scripps.wd115.myworkdayjobs.com/en-US/Scripps_Careers/job/Meteorologist--KGTV_JR036902-1",
+   "sector": "TV",
+   "state": "CA"
   },
   {
    "title": "METEOROLOGIST",
