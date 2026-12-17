@@ -1,139 +1,7 @@
 {
- "updated": "2026-12-16T19:50+00:00",
- "count": 35,
+ "updated": "2026-12-17T16:22+00:00",
+ "count": 18,
  "jobs": [
-  {
-   "title": "Weekend Meteorologist Reporter",
-   "employer": "Sinclair Broadcast Group",
-   "location": "Pensacola, FL",
-   "salary": null,
-   "date_posted": "2026-12-16",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/552957944",
-   "sector": "TV",
-   "state": "FL"
-  },
-  {
-   "title": "Meteorologist, T47 New York",
-   "employer": "Telemundo",
-   "location": "New York, NY",
-   "salary": null,
-   "date_posted": "2026-12-16",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/552940860",
-   "sector": "TV",
-   "state": "NY"
-  },
-  {
-   "title": "Meteorologist",
-   "employer": "Hearst Television",
-   "location": "Cape Coral, FL",
-   "salary": null,
-   "date_posted": "2026-12-16",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/552940753",
-   "sector": "TV",
-   "state": "FL"
-  },
-  {
-   "title": "Meteorologist - KVLY",
-   "employer": "Gray Television",
-   "location": "Fargo, ND",
-   "salary": null,
-   "date_posted": "2026-12-16",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/552939920",
-   "sector": "TV",
-   "state": "ND"
-  },
-  {
-   "title": "Weekend Meteorologist",
-   "employer": "Sinclair Broadcast Group",
-   "location": "Syracuse, NY",
-   "salary": null,
-   "date_posted": "2026-12-16",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/552939129",
-   "sector": "TV",
-   "state": "NY"
-  },
-  {
-   "title": "Meteorologist",
-   "employer": "Nexstar",
-   "location": "Wichita, KS",
-   "salary": null,
-   "date_posted": "2026-12-16",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/552938909",
-   "sector": "TV",
-   "state": "KS"
-  },
-  {
-   "title": "Meteorologist, KIVI",
-   "employer": "Scripps",
-   "location": "Nampa, ID",
-   "salary": null,
-   "date_posted": "2026-12-16",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/552938897",
-   "sector": "TV",
-   "state": "ID"
-  },
-  {
-   "title": "Meteorologist I",
-   "employer": "Nexstar",
-   "location": "North Chesterfield, VA",
-   "salary": null,
-   "date_posted": "2026-12-16",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/552938255",
-   "sector": "TV",
-   "state": "VA"
-  },
-  {
-   "title": "Weather Meteorologist",
-   "employer": "Fox",
-   "location": "Chicago, IL",
-   "salary": null,
-   "date_posted": "2026-12-16",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/552938160",
-   "sector": "TV",
-   "state": "IL"
-  },
-  {
-   "title": "Meteorologist, KOAA",
-   "employer": "Scripps",
-   "location": "Colorado Springs, CO",
-   "salary": null,
-   "date_posted": "2026-12-16",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/552934880",
-   "sector": "TV",
-   "state": "CO"
-  },
-  {
-   "title": "Meteorologist / MMJ",
-   "employer": "Nexstar",
-   "location": "IA",
-   "salary": null,
-   "date_posted": "2026-12-16",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/552934411",
-   "sector": "TV",
-   "state": "Other"
-  },
-  {
-   "title": "Freelance Meteorologist",
-   "employer": "Nexstar",
-   "location": "Dayton, OH",
-   "salary": null,
-   "date_posted": "2026-12-16",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/552916667",
-   "sector": "TV",
-   "state": "OH"
-  },
   {
    "title": "Lead Meteorologist",
    "employer": "National Oceanic and Atmospheric Administration",
@@ -157,28 +25,6 @@
    "state": "NY"
   },
   {
-   "title": "Launch Weather Officer, SLD 30 OSS",
-   "employer": "Space Systems Command",
-   "location": "Vandenberg AFB, California",
-   "salary": "Starting at $104,349 Per year (NH 3)",
-   "date_posted": "2026-12-09",
-   "source": "USAJOBS",
-   "url": "https://www.usajobs.gov/job/896041400",
-   "sector": "private",
-   "state": "CA"
-  },
-  {
-   "title": "Weekend Meteorologist",
-   "employer": "WSLS",
-   "location": "Roanoke, VA",
-   "salary": null,
-   "date_posted": "2026-12-06",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/541315013",
-   "sector": "TV",
-   "state": "VA"
-  },
-  {
    "title": "Digital Content & Engagement Intern \u2013 Forecasting and Communications",
    "employer": "AccuWeather",
    "location": "State College, PA",
@@ -190,28 +36,6 @@
    "state": "PA"
   },
   {
-   "title": "Meteorologist",
-   "employer": "WJXT",
-   "location": "Jacksonville, FL",
-   "salary": null,
-   "date_posted": "2026-12-03",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/530543337",
-   "sector": "TV",
-   "state": "FL"
-  },
-  {
-   "title": "Meteorologist",
-   "employer": "WDIV",
-   "location": "Detroit, MI",
-   "salary": null,
-   "date_posted": "2026-12-03",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/532962391",
-   "sector": "TV",
-   "state": "MI"
-  },
-  {
    "title": "Storm Warning Meteorologist",
    "employer": "AccuWeather",
    "location": "Wichita, KS",
@@ -221,17 +45,6 @@
    "url": "https://job-boards.greenhouse.io/accuweather/jobs/8406616",
    "sector": "private",
    "state": "KS"
-  },
-  {
-   "title": "METEOROLOGICAL TECHNICIAN",
-   "employer": "Air National Guard Units",
-   "location": "Niagara Falls, New York",
-   "salary": "Starting at $64,543 Per year (GS 9)",
-   "date_posted": "2026-11-16",
-   "source": "USAJOBS",
-   "url": "https://www.usajobs.gov/job/892947000",
-   "sector": "military",
-   "state": "NY"
   },
   {
    "title": "Weather Graphics Production Artist",
