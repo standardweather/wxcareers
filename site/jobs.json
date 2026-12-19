@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-18T16:07+00:00",
- "count": 33,
+ "updated": "2026-12-19T15:25+00:00",
+ "count": 32,
  "jobs": [
+  {
+   "title": "Meteorologist / Weather Forecaster (PT On-Call)",
+   "employer": "Morgan Murphy Media",
+   "location": "Kennewick, WA",
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/553347673",
+   "sector": "TV",
+   "state": "WA"
+  },
   {
    "title": "Meteorologist",
    "employer": "WJXT",
@@ -146,17 +157,6 @@
    "state": "VA"
   },
   {
-   "title": "Weather Meteorologist",
-   "employer": "Fox",
-   "location": "Chicago, IL",
-   "salary": null,
-   "date_posted": "2026-12-17",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/552938160",
-   "sector": "TV",
-   "state": "IL"
-  },
-  {
    "title": "Lead Meteorologist",
    "employer": "National Oceanic and Atmospheric Administration",
    "location": "Eureka, California + 9 location(s)",
@@ -199,17 +199,6 @@
    "url": "https://job-boards.greenhouse.io/accuweather/jobs/8189209",
    "sector": "private",
    "state": "PA"
-  },
-  {
-   "title": "Storm Warning Meteorologist",
-   "employer": "AccuWeather",
-   "location": "Wichita, KS",
-   "salary": null,
-   "date_posted": "2026-11-25",
-   "source": "Greenhouse (employer careers page)",
-   "url": "https://job-boards.greenhouse.io/accuweather/jobs/8406616",
-   "sector": "private",
-   "state": "KS"
   },
   {
    "title": "Weather Graphics Production Artist",
