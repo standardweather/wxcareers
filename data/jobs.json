@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-19T15:25+00:00",
+ "updated": "2026-12-20T15:36+00:00",
  "count": 32,
  "jobs": [
+  {
+   "title": "Research Meteorologist",
+   "employer": "Applied Research Solutions",
+   "location": "Dayton, OH",
+   "salary": null,
+   "date_posted": "2026-12-20",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/553429899",
+   "sector": "private",
+   "state": "OH"
+  },
   {
    "title": "Meteorologist / Weather Forecaster (PT On-Call)",
    "employer": "Morgan Murphy Media",
@@ -144,17 +155,6 @@
    "url": "https://www.ihirebroadcasting.com/jobs/view/552938897",
    "sector": "TV",
    "state": "ID"
-  },
-  {
-   "title": "Meteorologist I",
-   "employer": "Nexstar",
-   "location": "North Chesterfield, VA",
-   "salary": null,
-   "date_posted": "2026-12-17",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/552938255",
-   "sector": "TV",
-   "state": "VA"
   },
   {
    "title": "Lead Meteorologist",
