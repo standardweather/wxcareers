@@ -1,17 +1,39 @@
 {
- "updated": "2026-12-20T15:36+00:00",
- "count": 32,
+ "updated": "2026-12-21T19:43+00:00",
+ "count": 34,
  "jobs": [
   {
-   "title": "Research Meteorologist",
-   "employer": "Applied Research Solutions",
-   "location": "Dayton, OH",
+   "title": "Weekend Meteorologist",
+   "employer": "WSLS",
+   "location": "Roanoke, VA",
+   "salary": null,
+   "date_posted": "2026-12-21",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/541315013",
+   "sector": "TV",
+   "state": "VA"
+  },
+  {
+   "title": "Storm Warning Meteorologist",
+   "employer": "AccuWeather",
+   "location": "Wichita, KS",
+   "salary": null,
+   "date_posted": "2026-12-21",
+   "source": "Greenhouse (employer careers page)",
+   "url": "https://job-boards.greenhouse.io/accuweather/jobs/8288794",
+   "sector": "private",
+   "state": "KS"
+  },
+  {
+   "title": "Digital Meteorologist - Week",
+   "employer": "Gray Television",
+   "location": "East Peoria, IL",
    "salary": null,
    "date_posted": "2026-12-20",
    "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/553429899",
-   "sector": "private",
-   "state": "OH"
+   "url": "https://www.ihirebroadcasting.com/jobs/view/553499822",
+   "sector": "TV",
+   "state": "IL"
   },
   {
    "title": "Meteorologist / Weather Forecaster (PT On-Call)",
@@ -23,6 +45,17 @@
    "url": "https://www.ihirebroadcasting.com/jobs/view/553347673",
    "sector": "TV",
    "state": "WA"
+  },
+  {
+   "title": "Research Meteorologist",
+   "employer": "Applied Research Solutions",
+   "location": "Dayton, OH",
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/553429899",
+   "sector": "private",
+   "state": "OH"
   },
   {
    "title": "Meteorologist",
@@ -73,7 +106,7 @@
    "employer": "Eugene Jobs",
    "location": "Eugene, OR",
    "salary": null,
-   "date_posted": "2026-12-18",
+   "date_posted": "2026-12-17",
    "source": "iHireBroadcasting",
    "url": "https://www.ihirebroadcasting.com/jobs/view/553111404",
    "sector": "private",
@@ -84,7 +117,7 @@
    "employer": "Sinclair Broadcast Group",
    "location": "Pensacola, FL",
    "salary": null,
-   "date_posted": "2026-12-17",
+   "date_posted": "2026-12-16",
    "source": "iHireBroadcasting",
    "url": "https://www.ihirebroadcasting.com/jobs/view/552957944",
    "sector": "TV",
@@ -95,7 +128,7 @@
    "employer": "Telemundo",
    "location": "New York, NY",
    "salary": null,
-   "date_posted": "2026-12-17",
+   "date_posted": "2026-12-16",
    "source": "iHireBroadcasting",
    "url": "https://www.ihirebroadcasting.com/jobs/view/552940860",
    "sector": "TV",
@@ -106,7 +139,7 @@
    "employer": "Hearst Television",
    "location": "Cape Coral, FL",
    "salary": null,
-   "date_posted": "2026-12-17",
+   "date_posted": "2026-12-16",
    "source": "iHireBroadcasting",
    "url": "https://www.ihirebroadcasting.com/jobs/view/552940753",
    "sector": "TV",
@@ -117,7 +150,7 @@
    "employer": "Gray Television",
    "location": "Fargo, ND",
    "salary": null,
-   "date_posted": "2026-12-17",
+   "date_posted": "2026-12-16",
    "source": "iHireBroadcasting",
    "url": "https://www.ihirebroadcasting.com/jobs/view/552939920",
    "sector": "TV",
@@ -128,7 +161,7 @@
    "employer": "Sinclair Broadcast Group",
    "location": "Syracuse, NY",
    "salary": null,
-   "date_posted": "2026-12-17",
+   "date_posted": "2026-12-16",
    "source": "iHireBroadcasting",
    "url": "https://www.ihirebroadcasting.com/jobs/view/552939129",
    "sector": "TV",
@@ -139,22 +172,11 @@
    "employer": "Nexstar",
    "location": "Wichita, KS",
    "salary": null,
-   "date_posted": "2026-12-17",
+   "date_posted": "2026-12-16",
    "source": "iHireBroadcasting",
    "url": "https://www.ihirebroadcasting.com/jobs/view/552938909",
    "sector": "TV",
    "state": "KS"
-  },
-  {
-   "title": "Meteorologist, KIVI",
-   "employer": "Scripps",
-   "location": "Nampa, ID",
-   "salary": null,
-   "date_posted": "2026-12-17",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/552938897",
-   "sector": "TV",
-   "state": "ID"
   },
   {
    "title": "Lead Meteorologist",
@@ -179,15 +201,15 @@
    "state": "NY"
   },
   {
-   "title": "Weekend Meteorologist",
-   "employer": "WSLS",
-   "location": "Roanoke, VA",
-   "salary": null,
-   "date_posted": "2026-12-06",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/541315013",
-   "sector": "TV",
-   "state": "VA"
+   "title": "Launch Weather Officer, SLD 30 OSS",
+   "employer": "Space Systems Command",
+   "location": "Vandenberg AFB, California",
+   "salary": "Starting at $104,349 Per year (NH 3)",
+   "date_posted": "2026-12-09",
+   "source": "USAJOBS",
+   "url": "https://www.usajobs.gov/job/896041400",
+   "sector": "private",
+   "state": "CA"
   },
   {
    "title": "Digital Content & Engagement Intern \u2013 Forecasting and Communications",
