@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-21T19:43+00:00",
- "count": 34,
+ "updated": "2026-12-22T17:27+00:00",
+ "count": 33,
  "jobs": [
+  {
+   "title": "Meteorologist",
+   "employer": "State of North Carolina",
+   "location": "NC",
+   "salary": null,
+   "date_posted": "2026-12-22",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/553690185",
+   "sector": "private",
+   "state": "Other"
+  },
+  {
+   "title": "Supervisory Meteorologist",
+   "employer": "National Oceanic and Atmospheric Administration",
+   "location": "College Park, MD",
+   "salary": null,
+   "date_posted": "2026-12-22",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/553663028",
+   "sector": "federal",
+   "state": "MD"
+  },
   {
    "title": "Weekend Meteorologist",
    "employer": "WSLS",
@@ -102,22 +124,11 @@
    "state": "OH"
   },
   {
-   "title": "Meteorologist",
-   "employer": "Eugene Jobs",
-   "location": "Eugene, OR",
-   "salary": null,
-   "date_posted": "2026-12-17",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/553111404",
-   "sector": "private",
-   "state": "OR"
-  },
-  {
    "title": "Weekend Meteorologist Reporter",
    "employer": "Sinclair Broadcast Group",
    "location": "Pensacola, FL",
    "salary": null,
-   "date_posted": "2026-12-16",
+   "date_posted": "2026-12-17",
    "source": "iHireBroadcasting",
    "url": "https://www.ihirebroadcasting.com/jobs/view/552957944",
    "sector": "TV",
@@ -166,17 +177,6 @@
    "url": "https://www.ihirebroadcasting.com/jobs/view/552939129",
    "sector": "TV",
    "state": "NY"
-  },
-  {
-   "title": "Meteorologist",
-   "employer": "Nexstar",
-   "location": "Wichita, KS",
-   "salary": null,
-   "date_posted": "2026-12-16",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/552938909",
-   "sector": "TV",
-   "state": "KS"
   },
   {
    "title": "Lead Meteorologist",
@@ -276,17 +276,6 @@
    "url": "https://job-boards.greenhouse.io/theweathercompany/jobs/5270411007",
    "sector": "private",
    "state": "Remote"
-  },
-  {
-   "title": "Meteorologist, KGTV",
-   "employer": "Scripps (KGTV ABC 10)",
-   "location": "San Diego, CA",
-   "salary": "$120,000 - $130,000 per year",
-   "date_posted": "2026-10-19",
-   "source": "Employer careers page",
-   "url": "https://scripps.wd115.myworkdayjobs.com/en-US/Scripps_Careers/job/Meteorologist--KGTV_JR036902-1",
-   "sector": "TV",
-   "state": "CA"
   },
   {
    "title": "METEOROLOGIST",
