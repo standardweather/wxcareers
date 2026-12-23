@@ -1,7 +1,40 @@
 {
- "updated": "2026-12-22T17:27+00:00",
- "count": 33,
+ "updated": "2026-12-23T17:07+00:00",
+ "count": 37,
  "jobs": [
+  {
+   "title": "Meteorologist",
+   "employer": "United States Fleet Forces Command",
+   "location": "Pearl Harbor, HI",
+   "salary": null,
+   "date_posted": "2026-12-23",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/553800477",
+   "sector": "private",
+   "state": "HI"
+  },
+  {
+   "title": "Applied Meteorologist",
+   "employer": "AccuWeather",
+   "location": "State College, PA",
+   "salary": null,
+   "date_posted": "2026-12-23",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/553793558",
+   "sector": "private",
+   "state": "PA"
+  },
+  {
+   "title": "Applied Meteorologist - Radar and Satellite",
+   "employer": "AccuWeather",
+   "location": "Remote; State College, PA",
+   "salary": null,
+   "date_posted": "2026-12-23",
+   "source": "Greenhouse (employer careers page)",
+   "url": "https://job-boards.greenhouse.io/accuweather/jobs/8510353",
+   "sector": "private",
+   "state": "PA"
+  },
   {
    "title": "Meteorologist",
    "employer": "State of North Carolina",
@@ -23,6 +56,28 @@
    "url": "https://www.ihirebroadcasting.com/jobs/view/553663028",
    "sector": "federal",
    "state": "MD"
+  },
+  {
+   "title": "Forecasting Intern, State College, PA",
+   "employer": "AccuWeather",
+   "location": "State College, PA",
+   "salary": null,
+   "date_posted": "2026-12-22",
+   "source": "Greenhouse (employer careers page)",
+   "url": "https://job-boards.greenhouse.io/accuweather/jobs/8509829",
+   "sector": "academic",
+   "state": "PA"
+  },
+  {
+   "title": "Forecasting Intern, Wichita, KS",
+   "employer": "AccuWeather",
+   "location": "Wichita, KS",
+   "salary": null,
+   "date_posted": "2026-12-22",
+   "source": "Greenhouse (employer careers page)",
+   "url": "https://job-boards.greenhouse.io/accuweather/jobs/8509792",
+   "sector": "private",
+   "state": "KS"
   },
   {
    "title": "Weekend Meteorologist",
@@ -139,7 +194,7 @@
    "employer": "Telemundo",
    "location": "New York, NY",
    "salary": null,
-   "date_posted": "2026-12-16",
+   "date_posted": "2026-12-17",
    "source": "iHireBroadcasting",
    "url": "https://www.ihirebroadcasting.com/jobs/view/552940860",
    "sector": "TV",
@@ -150,33 +205,11 @@
    "employer": "Hearst Television",
    "location": "Cape Coral, FL",
    "salary": null,
-   "date_posted": "2026-12-16",
+   "date_posted": "2026-12-17",
    "source": "iHireBroadcasting",
    "url": "https://www.ihirebroadcasting.com/jobs/view/552940753",
    "sector": "TV",
    "state": "FL"
-  },
-  {
-   "title": "Meteorologist - KVLY",
-   "employer": "Gray Television",
-   "location": "Fargo, ND",
-   "salary": null,
-   "date_posted": "2026-12-16",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/552939920",
-   "sector": "TV",
-   "state": "ND"
-  },
-  {
-   "title": "Weekend Meteorologist",
-   "employer": "Sinclair Broadcast Group",
-   "location": "Syracuse, NY",
-   "salary": null,
-   "date_posted": "2026-12-16",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/552939129",
-   "sector": "TV",
-   "state": "NY"
   },
   {
    "title": "Lead Meteorologist",
@@ -276,6 +309,17 @@
    "url": "https://job-boards.greenhouse.io/theweathercompany/jobs/5270411007",
    "sector": "private",
    "state": "Remote"
+  },
+  {
+   "title": "Meteorologist, KGTV",
+   "employer": "Scripps (KGTV ABC 10)",
+   "location": "San Diego, CA",
+   "salary": "$120,000 - $130,000 per year",
+   "date_posted": "2026-10-19",
+   "source": "Employer careers page",
+   "url": "https://scripps.wd115.myworkdayjobs.com/en-US/Scripps_Careers/job/Meteorologist--KGTV_JR036902-1",
+   "sector": "TV",
+   "state": "CA"
   },
   {
    "title": "METEOROLOGIST",
