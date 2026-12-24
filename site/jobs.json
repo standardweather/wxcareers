@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-23T17:07+00:00",
+ "updated": "2026-12-24T17:07+00:00",
  "count": 37,
  "jobs": [
+  {
+   "title": "Meteorologist (Morning/Noon) - Wlio",
+   "employer": "Gray Television",
+   "location": "Lima, OH",
+   "salary": null,
+   "date_posted": "2026-12-24",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/553933797",
+   "sector": "TV",
+   "state": "OH"
+  },
+  {
+   "title": "Meteorologist (Dayside) - Kytv/Kspr",
+   "employer": "Gray Television",
+   "location": "Springfield, MO",
+   "salary": null,
+   "date_posted": "2026-12-24",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/553933796",
+   "sector": "TV",
+   "state": "MO"
+  },
   {
    "title": "Meteorologist",
    "employer": "United States Fleet Forces Command",
@@ -186,28 +208,6 @@
    "date_posted": "2026-12-17",
    "source": "iHireBroadcasting",
    "url": "https://www.ihirebroadcasting.com/jobs/view/552957944",
-   "sector": "TV",
-   "state": "FL"
-  },
-  {
-   "title": "Meteorologist, T47 New York",
-   "employer": "Telemundo",
-   "location": "New York, NY",
-   "salary": null,
-   "date_posted": "2026-12-17",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/552940860",
-   "sector": "TV",
-   "state": "NY"
-  },
-  {
-   "title": "Meteorologist",
-   "employer": "Hearst Television",
-   "location": "Cape Coral, FL",
-   "salary": null,
-   "date_posted": "2026-12-17",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/552940753",
    "sector": "TV",
    "state": "FL"
   },
