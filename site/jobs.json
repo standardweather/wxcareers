@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-24T17:07+00:00",
- "count": 37,
+ "updated": "2026-12-25T17:08+00:00",
+ "count": 36,
  "jobs": [
+  {
+   "title": "Meteorologist/MSJ",
+   "employer": "TEGNA Inc.",
+   "location": "Tampa, FL",
+   "salary": null,
+   "date_posted": "2026-12-25",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/554104947",
+   "sector": "TV",
+   "state": "FL"
+  },
+  {
+   "title": "Climate Analyst",
+   "employer": "Columbia River Inter-Tribal Fish Commission (CRITFC)",
+   "location": "Portland, OR",
+   "salary": null,
+   "date_posted": "2026-12-24",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/554028271",
+   "sector": "private",
+   "state": "OR"
+  },
   {
    "title": "Meteorologist (Morning/Noon) - Wlio",
    "employer": "Gray Television",
@@ -190,28 +212,6 @@
    "state": "NJ"
   },
   {
-   "title": "Weekend AM/Fill-in Meteorologist",
-   "employer": "Nexstar",
-   "location": "Dayton, OH",
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/553196709",
-   "sector": "TV",
-   "state": "OH"
-  },
-  {
-   "title": "Weekend Meteorologist Reporter",
-   "employer": "Sinclair Broadcast Group",
-   "location": "Pensacola, FL",
-   "salary": null,
-   "date_posted": "2026-12-17",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/552957944",
-   "sector": "TV",
-   "state": "FL"
-  },
-  {
    "title": "Lead Meteorologist",
    "employer": "National Oceanic and Atmospheric Administration",
    "location": "Eureka, California + 9 location(s)",
@@ -265,17 +265,6 @@
    "url": "https://job-boards.greenhouse.io/accuweather/jobs/8367396",
    "sector": "private",
    "state": "PA"
-  },
-  {
-   "title": "Software Development Engineer in Test (SDET) \u2013 Weather Platforms",
-   "employer": "Spire Global",
-   "location": "Boulder, Colorado, United States",
-   "salary": null,
-   "date_posted": "2026-11-11",
-   "source": "Greenhouse (employer careers page)",
-   "url": "https://spire.com/careers/job-openings/job/?gh_jid=7898534&gh_jid=7898534",
-   "sector": "private",
-   "state": "CO"
   },
   {
    "title": "Senior Lightning Scientist",
