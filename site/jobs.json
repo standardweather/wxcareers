@@ -1,7 +1,62 @@
 {
- "updated": "2026-12-26T16:07+00:00",
- "count": 39,
+ "updated": "2026-12-27T16:51+00:00",
+ "count": 42,
  "jobs": [
+  {
+   "title": "Computational Atmospheric Scientist",
+   "employer": "Aligned Labs Inc",
+   "location": "New York, NY",
+   "salary": null,
+   "date_posted": "2026-12-27",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/538925245",
+   "sector": "private",
+   "state": "NY"
+  },
+  {
+   "title": "Climate Analyst",
+   "employer": "Ocean Conservancy",
+   "location": "Washington, DC",
+   "salary": null,
+   "date_posted": "2026-12-27",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/537345094",
+   "sector": "private",
+   "state": "DC"
+  },
+  {
+   "title": "Meteorologist Developer",
+   "employer": "Lynker",
+   "location": "College Park, MD",
+   "salary": null,
+   "date_posted": "2026-12-27",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/532817889",
+   "sector": "private",
+   "state": "MD"
+  },
+  {
+   "title": "Meteorologist",
+   "employer": "Hearst Television, Inc.",
+   "location": "Dallas, TX",
+   "salary": null,
+   "date_posted": "2026-12-27",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/528371528",
+   "sector": "TV",
+   "state": "TX"
+  },
+  {
+   "title": "Applied Meteorologist",
+   "employer": "Eugene Jobs",
+   "location": "Wrangell, AK",
+   "salary": null,
+   "date_posted": "2026-12-26",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/554178478",
+   "sector": "private",
+   "state": "AK"
+  },
   {
    "title": "Weather Forecaster/Observer-Corpus Christi, TX job in Corpus Christi",
    "employer": "RedTown Technical Services, LLC",
@@ -18,55 +73,11 @@
    "employer": "TEGNA Inc.",
    "location": "Tampa, FL",
    "salary": null,
-   "date_posted": "2026-12-26",
+   "date_posted": "2026-12-25",
    "source": "iHireBroadcasting",
    "url": "https://www.ihirebroadcasting.com/jobs/view/554104947",
    "sector": "TV",
    "state": "FL"
-  },
-  {
-   "title": "Computational Atmospheric Scientist",
-   "employer": "Aligned Labs Inc",
-   "location": "New York, NY",
-   "salary": null,
-   "date_posted": "2026-12-26",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/538925245",
-   "sector": "private",
-   "state": "NY"
-  },
-  {
-   "title": "Climate Analyst",
-   "employer": "Ocean Conservancy",
-   "location": "Washington, DC",
-   "salary": null,
-   "date_posted": "2026-12-26",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/537345094",
-   "sector": "private",
-   "state": "DC"
-  },
-  {
-   "title": "Meteorologist Developer",
-   "employer": "Lynker",
-   "location": "College Park, MD",
-   "salary": null,
-   "date_posted": "2026-12-26",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/532817889",
-   "sector": "private",
-   "state": "MD"
-  },
-  {
-   "title": "Meteorologist",
-   "employer": "Hearst Television, Inc.",
-   "location": "Dallas, TX",
-   "salary": null,
-   "date_posted": "2026-12-26",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/528371528",
-   "sector": "TV",
-   "state": "TX"
   },
   {
    "title": "Climate Analyst",
@@ -256,6 +267,17 @@
    "state": "MI"
   },
   {
+   "title": "News 12 Meteorologist - Freelance",
+   "employer": "Optimum Communications Inc",
+   "location": "Edison, NJ",
+   "salary": null,
+   "date_posted": "2026-12-18",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/553227665",
+   "sector": "TV",
+   "state": "NJ"
+  },
+  {
    "title": "Lead Meteorologist",
    "employer": "National Oceanic and Atmospheric Administration",
    "location": "Eureka, California + 9 location(s)",
@@ -342,6 +364,17 @@
    "url": "https://job-boards.greenhouse.io/theweathercompany/jobs/5270411007",
    "sector": "private",
    "state": "Remote"
+  },
+  {
+   "title": "Meteorologist, KGTV",
+   "employer": "Scripps (KGTV ABC 10)",
+   "location": "San Diego, CA",
+   "salary": "$120,000 - $130,000 per year",
+   "date_posted": "2026-10-19",
+   "source": "Employer careers page",
+   "url": "https://scripps.wd115.myworkdayjobs.com/en-US/Scripps_Careers/job/Meteorologist--KGTV_JR036902-1",
+   "sector": "TV",
+   "state": "CA"
   },
   {
    "title": "METEOROLOGIST",
