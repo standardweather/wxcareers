@@ -1,46 +1,24 @@
 {
- "updated": "2026-12-27T16:51+00:00",
- "count": 42,
+ "updated": "2026-12-28T20:41+00:00",
+ "count": 38,
  "jobs": [
   {
    "title": "Computational Atmospheric Scientist",
    "employer": "Aligned Labs Inc",
    "location": "New York, NY",
    "salary": null,
-   "date_posted": "2026-12-27",
+   "date_posted": "2026-12-28",
    "source": "iHireBroadcasting",
    "url": "https://www.ihirebroadcasting.com/jobs/view/538925245",
    "sector": "private",
    "state": "NY"
   },
   {
-   "title": "Climate Analyst",
-   "employer": "Ocean Conservancy",
-   "location": "Washington, DC",
-   "salary": null,
-   "date_posted": "2026-12-27",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/537345094",
-   "sector": "private",
-   "state": "DC"
-  },
-  {
-   "title": "Meteorologist Developer",
-   "employer": "Lynker",
-   "location": "College Park, MD",
-   "salary": null,
-   "date_posted": "2026-12-27",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/532817889",
-   "sector": "private",
-   "state": "MD"
-  },
-  {
    "title": "Meteorologist",
    "employer": "Hearst Television, Inc.",
    "location": "Dallas, TX",
    "salary": null,
-   "date_posted": "2026-12-27",
+   "date_posted": "2026-12-28",
    "source": "iHireBroadcasting",
    "url": "https://www.ihirebroadcasting.com/jobs/view/528371528",
    "sector": "TV",
@@ -58,11 +36,11 @@
    "state": "AK"
   },
   {
-   "title": "Weather Forecaster/Observer-Corpus Christi, TX job in Corpus Christi",
+   "title": "Weather Forecaster/Observer-Corpus Christi, TX",
    "employer": "RedTown Technical Services, LLC",
    "location": "Corpus Christi, TX",
    "salary": null,
-   "date_posted": "2026-12-26",
+   "date_posted": "2026-12-25",
    "source": "iHireBroadcasting",
    "url": "https://www.ihirebroadcasting.com/jobs/view/554114340",
    "sector": "private",
@@ -70,7 +48,7 @@
   },
   {
    "title": "Meteorologist/MSJ",
-   "employer": "TEGNA Inc.",
+   "employer": "Tegna",
    "location": "Tampa, FL",
    "salary": null,
    "date_posted": "2026-12-25",
@@ -84,7 +62,7 @@
    "employer": "Columbia River Inter-Tribal Fish Commission (CRITFC)",
    "location": "Portland, OR",
    "salary": null,
-   "date_posted": "2026-12-25",
+   "date_posted": "2026-12-24",
    "source": "iHireBroadcasting",
    "url": "https://www.ihirebroadcasting.com/jobs/view/554028271",
    "sector": "private",
@@ -223,17 +201,6 @@
    "state": "IL"
   },
   {
-   "title": "Research Meteorologist",
-   "employer": "Applied Research Solutions",
-   "location": "Dayton, OH",
-   "salary": null,
-   "date_posted": "2026-12-20",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/553429899",
-   "sector": "private",
-   "state": "OH"
-  },
-  {
    "title": "Meteorologist / Weather Forecaster (PT On-Call)",
    "employer": "Morgan Murphy Media",
    "location": "Kennewick, WA",
@@ -265,17 +232,6 @@
    "url": "https://www.ihirebroadcasting.com/jobs/view/532962391",
    "sector": "TV",
    "state": "MI"
-  },
-  {
-   "title": "News 12 Meteorologist - Freelance",
-   "employer": "Optimum Communications Inc",
-   "location": "Edison, NJ",
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/553227665",
-   "sector": "TV",
-   "state": "NJ"
   },
   {
    "title": "Lead Meteorologist",
