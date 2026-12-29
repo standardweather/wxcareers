@@ -1,39 +1,28 @@
 {
- "updated": "2026-12-28T20:41+00:00",
- "count": 38,
+ "updated": "2026-12-29T17:49+00:00",
+ "count": 36,
  "jobs": [
   {
-   "title": "Computational Atmospheric Scientist",
-   "employer": "Aligned Labs Inc",
-   "location": "New York, NY",
+   "title": "Senior Atmospheric Scientist",
+   "employer": "PlanetiQ",
+   "location": "Golden, CO",
    "salary": null,
-   "date_posted": "2026-12-28",
+   "date_posted": "2026-12-29",
    "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/538925245",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/554408073",
    "sector": "private",
-   "state": "NY"
+   "state": "CO"
   },
   {
-   "title": "Meteorologist",
-   "employer": "Hearst Television, Inc.",
-   "location": "Dallas, TX",
-   "salary": null,
-   "date_posted": "2026-12-28",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/528371528",
-   "sector": "TV",
-   "state": "TX"
-  },
-  {
-   "title": "Applied Meteorologist",
-   "employer": "Eugene Jobs",
-   "location": "Wrangell, AK",
-   "salary": null,
-   "date_posted": "2026-12-26",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/554178478",
-   "sector": "private",
-   "state": "AK"
+   "title": "Meteorologist/Hydrologist/Physical Scientist",
+   "employer": "National Oceanic and Atmospheric Administration",
+   "location": "Middletown, Connecticut + 9 location(s)",
+   "salary": "Starting at $107,301 Per year (GS 13)",
+   "date_posted": "2026-12-29",
+   "source": "USAJOBS",
+   "url": "https://www.usajobs.gov/job/897931900",
+   "sector": "federal",
+   "state": "CT"
   },
   {
    "title": "Weather Forecaster/Observer-Corpus Christi, TX",
@@ -232,17 +221,6 @@
    "url": "https://www.ihirebroadcasting.com/jobs/view/532962391",
    "sector": "TV",
    "state": "MI"
-  },
-  {
-   "title": "Lead Meteorologist",
-   "employer": "National Oceanic and Atmospheric Administration",
-   "location": "Eureka, California + 9 location(s)",
-   "salary": "Starting at $106,437 Per year (GS 13)",
-   "date_posted": "2026-12-14",
-   "source": "USAJOBS",
-   "url": "https://www.usajobs.gov/job/896330100",
-   "sector": "federal",
-   "state": "CA"
   },
   {
    "title": "Aviation Meteorologist",
