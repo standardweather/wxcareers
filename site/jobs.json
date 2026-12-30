@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-29T17:49+00:00",
- "count": 36,
+ "updated": "2026-12-30T17:31+00:00",
+ "count": 37,
  "jobs": [
+  {
+   "title": "METEOROLOGICAL TECHNICIAN",
+   "employer": "Air Education and Training Command",
+   "location": "Lackland AFB, Texas",
+   "salary": "Starting at $62,629 Per year (GS 9)",
+   "date_posted": "2026-12-30",
+   "source": "USAJOBS",
+   "url": "https://www.usajobs.gov/job/898136200",
+   "sector": "private",
+   "state": "TX"
+  },
   {
    "title": "Senior Atmospheric Scientist",
    "employer": "PlanetiQ",
