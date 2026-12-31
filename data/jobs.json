@@ -1,7 +1,40 @@
 {
- "updated": "2026-12-30T17:31+00:00",
- "count": 37,
+ "updated": "2026-12-31T17:46+00:00",
+ "count": 39,
  "jobs": [
+  {
+   "title": "Meteorologist",
+   "employer": "United States Fleet Forces Command",
+   "location": "Monterey, CA",
+   "salary": null,
+   "date_posted": "2026-12-31",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/554533241",
+   "sector": "private",
+   "state": "CA"
+  },
+  {
+   "title": "KWTV Staff Meteorologist",
+   "employer": "Griffin Media",
+   "location": "Oklahoma City, OK",
+   "salary": null,
+   "date_posted": "2026-12-31",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/554520106",
+   "sector": "TV",
+   "state": "OK"
+  },
+  {
+   "title": "Chief Meteorologist - Spectrum News 1",
+   "employer": "Spectrum",
+   "location": "Buffalo, NY",
+   "salary": null,
+   "date_posted": "2026-12-31",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/554582202",
+   "sector": "TV",
+   "state": "NY"
+  },
   {
    "title": "METEOROLOGICAL TECHNICIAN",
    "employer": "Air Education and Training Command",
@@ -91,17 +124,6 @@
    "state": "MO"
   },
   {
-   "title": "Meteorologist",
-   "employer": "United States Fleet Forces Command",
-   "location": "Pearl Harbor, HI",
-   "salary": null,
-   "date_posted": "2026-12-23",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/553800477",
-   "sector": "private",
-   "state": "HI"
-  },
-  {
    "title": "Applied Meteorologist",
    "employer": "AccuWeather",
    "location": "State College, PA",
@@ -111,6 +133,17 @@
    "url": "https://www.ihirebroadcasting.com/jobs/view/553793558",
    "sector": "private",
    "state": "PA"
+  },
+  {
+   "title": "METEOROLOGIST",
+   "employer": "United States Fleet Forces Command",
+   "location": "Pearl Harbor, Hawaii",
+   "salary": "Starting at $111,119 Per year (GS 13)",
+   "date_posted": "2026-12-23",
+   "source": "USAJOBS",
+   "url": "https://www.usajobs.gov/job/897601300",
+   "sector": "private",
+   "state": "HI"
   },
   {
    "title": "Applied Meteorologist - Radar and Satellite",
@@ -199,17 +232,6 @@
    "url": "https://www.ihirebroadcasting.com/jobs/view/553499822",
    "sector": "TV",
    "state": "IL"
-  },
-  {
-   "title": "Meteorologist / Weather Forecaster (PT On-Call)",
-   "employer": "Morgan Murphy Media",
-   "location": "Kennewick, WA",
-   "salary": null,
-   "date_posted": "2026-12-19",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/553347673",
-   "sector": "TV",
-   "state": "WA"
   },
   {
    "title": "Meteorologist",
