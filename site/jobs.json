@@ -1,7 +1,84 @@
 {
- "updated": "2026-12-31T17:46+00:00",
- "count": 39,
+ "updated": "2027-01-01T18:00+00:00",
+ "count": 41,
  "jobs": [
+  {
+   "title": "Computational Atmospheric Scientist",
+   "employer": "Aligned Labs Inc",
+   "location": "New York, NY",
+   "salary": null,
+   "date_posted": "2027-01-01",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/538925245",
+   "sector": "private",
+   "state": "NY"
+  },
+  {
+   "title": "Meteorologist",
+   "employer": "Hearst Television, Inc.",
+   "location": "Dallas, TX",
+   "salary": null,
+   "date_posted": "2027-01-01",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/528371528",
+   "sector": "TV",
+   "state": "TX"
+  },
+  {
+   "title": "Weather Forecaster/Observer-Whidbey Island, WA",
+   "employer": "RedTown Technical Services, LLC",
+   "location": "Oak Harbor, WA",
+   "salary": null,
+   "date_posted": "2027-01-01",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/554808311",
+   "sector": "private",
+   "state": "WA"
+  },
+  {
+   "title": "Weather Forecaster/Observer-Guantanamo Bay, Cuba",
+   "employer": "RedTown Technical Services, LLC",
+   "location": "Norman, OK",
+   "salary": null,
+   "date_posted": "2027-01-01",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/554808132",
+   "sector": "private",
+   "state": "OK"
+  },
+  {
+   "title": "Meteorologist (Dayside) - Kytv/Kspr",
+   "employer": "Gray Media Inc",
+   "location": "Springfield, MO",
+   "salary": null,
+   "date_posted": "2027-01-01",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/554829778",
+   "sector": "TV",
+   "state": "MO"
+  },
+  {
+   "title": "Meteorologist (Wildfire)",
+   "employer": "NorthWestern Energy Group Inc",
+   "location": "Missoula, MT",
+   "salary": null,
+   "date_posted": "2027-01-01",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/554828996",
+   "sector": "energy",
+   "state": "MT"
+  },
+  {
+   "title": "Chief Meteorologist - Spectrum News 1",
+   "employer": "Spectrum",
+   "location": "Buffalo, NY",
+   "salary": null,
+   "date_posted": "2026-12-31",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/554582202",
+   "sector": "TV",
+   "state": "NY"
+  },
   {
    "title": "Meteorologist",
    "employer": "United States Fleet Forces Command",
@@ -23,17 +100,6 @@
    "url": "https://www.ihirebroadcasting.com/jobs/view/554520106",
    "sector": "TV",
    "state": "OK"
-  },
-  {
-   "title": "Chief Meteorologist - Spectrum News 1",
-   "employer": "Spectrum",
-   "location": "Buffalo, NY",
-   "salary": null,
-   "date_posted": "2026-12-31",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/554582202",
-   "sector": "TV",
-   "state": "NY"
   },
   {
    "title": "METEOROLOGICAL TECHNICIAN",
@@ -113,17 +179,6 @@
    "state": "OH"
   },
   {
-   "title": "Meteorologist (Dayside) - Kytv/Kspr",
-   "employer": "Gray Television",
-   "location": "Springfield, MO",
-   "salary": null,
-   "date_posted": "2026-12-24",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/553933796",
-   "sector": "TV",
-   "state": "MO"
-  },
-  {
    "title": "Applied Meteorologist",
    "employer": "AccuWeather",
    "location": "State College, PA",
@@ -170,11 +225,11 @@
   {
    "title": "Supervisory Meteorologist",
    "employer": "National Oceanic and Atmospheric Administration",
-   "location": "College Park, MD",
-   "salary": null,
+   "location": "College Park, Maryland",
+   "salary": "Starting at $169,279 Per year (GS 15)",
    "date_posted": "2026-12-22",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/553663028",
+   "source": "USAJOBS",
+   "url": "https://www.usajobs.gov/job/897459500",
    "sector": "federal",
    "state": "MD"
   },
@@ -221,17 +276,6 @@
    "url": "https://job-boards.greenhouse.io/accuweather/jobs/8288794",
    "sector": "private",
    "state": "KS"
-  },
-  {
-   "title": "Digital Meteorologist - Week",
-   "employer": "Gray Television",
-   "location": "East Peoria, IL",
-   "salary": null,
-   "date_posted": "2026-12-20",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/553499822",
-   "sector": "TV",
-   "state": "IL"
   },
   {
    "title": "Meteorologist",
@@ -408,28 +452,6 @@
    "url": "https://www.usajobs.gov/job/862936600",
    "sector": "military",
    "state": "Other"
-  },
-  {
-   "title": "SUPERVISORY METEOROLOGICAL TECHNICIAN - TITLE 32",
-   "employer": "Air National Guard Units",
-   "location": "Robins AFB, Georgia",
-   "salary": "Starting at $73,939 Per year (GS 11)",
-   "date_posted": "2026-01-02",
-   "source": "USAJOBS",
-   "url": "https://www.usajobs.gov/job/851076600",
-   "sector": "military",
-   "state": "GA"
-  },
-  {
-   "title": "METEOROLOGICAL TECHNICIAN - TITLE 32",
-   "employer": "Air National Guard Units",
-   "location": "Robins AFB, Georgia",
-   "salary": "Starting at $61,111 Per year (GS 9)",
-   "date_posted": "2026-01-02",
-   "source": "USAJOBS",
-   "url": "https://www.usajobs.gov/job/851247100",
-   "sector": "military",
-   "state": "GA"
   }
  ]
 }
