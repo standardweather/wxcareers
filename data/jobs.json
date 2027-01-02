@@ -1,13 +1,13 @@
 {
- "updated": "2027-01-01T18:00+00:00",
- "count": 41,
+ "updated": "2027-01-02T16:50+00:00",
+ "count": 40,
  "jobs": [
   {
    "title": "Computational Atmospheric Scientist",
    "employer": "Aligned Labs Inc",
    "location": "New York, NY",
    "salary": null,
-   "date_posted": "2027-01-01",
+   "date_posted": "2027-01-02",
    "source": "iHireBroadcasting",
    "url": "https://www.ihirebroadcasting.com/jobs/view/538925245",
    "sector": "private",
@@ -18,11 +18,33 @@
    "employer": "Hearst Television, Inc.",
    "location": "Dallas, TX",
    "salary": null,
-   "date_posted": "2027-01-01",
+   "date_posted": "2027-01-02",
    "source": "iHireBroadcasting",
    "url": "https://www.ihirebroadcasting.com/jobs/view/528371528",
    "sector": "TV",
    "state": "TX"
+  },
+  {
+   "title": "Meteorologist",
+   "employer": "WJXT",
+   "location": "Jacksonville, FL",
+   "salary": null,
+   "date_posted": "2027-01-02",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/530543337",
+   "sector": "TV",
+   "state": "FL"
+  },
+  {
+   "title": "Meteorologist",
+   "employer": "WDIV",
+   "location": "Detroit, MI",
+   "salary": null,
+   "date_posted": "2027-01-02",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/532962391",
+   "sector": "TV",
+   "state": "MI"
   },
   {
    "title": "Weather Forecaster/Observer-Whidbey Island, WA",
@@ -73,7 +95,7 @@
    "employer": "Spectrum",
    "location": "Buffalo, NY",
    "salary": null,
-   "date_posted": "2026-12-31",
+   "date_posted": "2027-01-01",
    "source": "iHireBroadcasting",
    "url": "https://www.ihirebroadcasting.com/jobs/view/554582202",
    "sector": "TV",
@@ -139,11 +161,22 @@
    "employer": "RedTown Technical Services, LLC",
    "location": "Corpus Christi, TX",
    "salary": null,
-   "date_posted": "2026-12-25",
+   "date_posted": "2026-12-26",
    "source": "iHireBroadcasting",
    "url": "https://www.ihirebroadcasting.com/jobs/view/554114340",
    "sector": "private",
    "state": "TX"
+  },
+  {
+   "title": "Climate Analyst",
+   "employer": "Columbia River Inter-Tribal Fish Commission (CRITFC)",
+   "location": "Portland, OR",
+   "salary": null,
+   "date_posted": "2026-12-25",
+   "source": "iHireBroadcasting",
+   "url": "https://www.ihirebroadcasting.com/jobs/view/554028271",
+   "sector": "private",
+   "state": "OR"
   },
   {
    "title": "Meteorologist/MSJ",
@@ -155,17 +188,6 @@
    "url": "https://www.ihirebroadcasting.com/jobs/view/554104947",
    "sector": "TV",
    "state": "FL"
-  },
-  {
-   "title": "Climate Analyst",
-   "employer": "Columbia River Inter-Tribal Fish Commission (CRITFC)",
-   "location": "Portland, OR",
-   "salary": null,
-   "date_posted": "2026-12-24",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/554028271",
-   "sector": "private",
-   "state": "OR"
   },
   {
    "title": "Meteorologist (Morning/Noon) - Wlio",
@@ -210,17 +232,6 @@
    "url": "https://job-boards.greenhouse.io/accuweather/jobs/8510353",
    "sector": "private",
    "state": "PA"
-  },
-  {
-   "title": "Meteorologist",
-   "employer": "State of North Carolina",
-   "location": "NC",
-   "salary": null,
-   "date_posted": "2026-12-22",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/553690185",
-   "sector": "private",
-   "state": "Other"
   },
   {
    "title": "Supervisory Meteorologist",
@@ -276,28 +287,6 @@
    "url": "https://job-boards.greenhouse.io/accuweather/jobs/8288794",
    "sector": "private",
    "state": "KS"
-  },
-  {
-   "title": "Meteorologist",
-   "employer": "WJXT",
-   "location": "Jacksonville, FL",
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/530543337",
-   "sector": "TV",
-   "state": "FL"
-  },
-  {
-   "title": "Meteorologist",
-   "employer": "WDIV",
-   "location": "Detroit, MI",
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "source": "iHireBroadcasting",
-   "url": "https://www.ihirebroadcasting.com/jobs/view/532962391",
-   "sector": "TV",
-   "state": "MI"
   },
   {
    "title": "Aviation Meteorologist",
